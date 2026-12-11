@@ -1,0 +1,49 @@
+name: PQG Verification CI (Lean 4.14.0 + Python Physics Suite)
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  lean4-kernel-verification:
+    name: Lean 4.14.0 Kernel Build & Exhaustive Axiom Audit
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: lean
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan & Lean 4.14.0 toolchain
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Build verified 34-theorem core (zero sorry, zero custom axioms)
+        run: |
+          lake build
+          ! grep -rn "\bsorry\b" PQG/ PQG.lean
+          ! grep -rn "^axiom " PQG/ PQG.lean
+      - name: Run ComparatorSpec & Exhaustive 34-Theorem Axiom Audit
+        run: |
+          lake env lean PQG/ComparatorSpec.lean
+          lake env lean PQG/AuditAll.lean
+      - name: Check Rev. 2 Two-Layer Net & Lemma 6a Formalization
+        run: |
+          lake env lean PQG/TwoLayerNet.lean
+
+  python-physics-suite:
+    name: Python Physics, Cosmology & Negative-Ledger Test Suite
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install scientific dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run full 19-test PQG verification suite
+        run: |
+          python tests/run_all_tests.py

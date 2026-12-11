@@ -1,0 +1,25 @@
+# Lean 4 / Lake
+lean4/.lake/
+lean4/lake-manifest.json
+*.olean
+*.ilean
+*.trace
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# LaTeX / OS
+*.aux
+*.log
+*.out
+*.toc
+.DS_Store
+Thumbs.db
+
+# Lean build directory (this layout)
+lean/.lake/
+lean/lake-manifest.json

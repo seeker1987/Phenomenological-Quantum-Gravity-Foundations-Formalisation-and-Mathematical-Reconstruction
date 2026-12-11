@@ -1,0 +1,1509 @@
+
+æË	
+âË	1From_Disclosure_to_Quantum_Gravity_Rev2_Clean.pdfÛ<!-- Page 1 of 13 -->  
+  
+
+# From Disclosure to Quantum Gravity: A Derivation in Seven Steps  
+
+Revised Edition (Rev. 2 - Abelian-Collapse Resolution, Split Step-6 Accounting, and Continuum Sync)  
+Chandan Rai  
+December 2026  
+
+# ABSTRACT  
+
+This document assembles the programme into one chain: seven steps and a single assertion. Steps 1 to 5 are the content of Sections 2 and 3 of the companion paper Physics from Within, compressed to what the argument needs. Step 6 derives microcausality from retention: Lemma 6a derives no-signalling between retention-incomparable disclosures directly from P3; Route 6d elevates finite-dimensional projection commutativity (Lahti) as the primary finite-capacity derivation native to P1; and Route 6c composes Lemma 6a with Soulas's pointwise quantum field theory theorem conditional on smeared-field generation and background transfer. Step 7 dissolves, rather than tames, the Type III\_{1} obstruction to horizon entropy within the finite-capacity Type I setting. The assertion is P5, labelled plainly as an assertion. Three closing sections state the single two-layer object the chain describes separating the commutative retained-record subalgebras M\_{x} propagating along the causal order from the non-commutative local observable algebras \\mathcal{A}(R) ordered by region inclusion, thereby eliminating abelian collapse while exposing a no-cloning / broadcast consistency law-what the chain establishes, and the two premises it leaves open (01 and O2). The document contains no new Category (C) result and no new prediction.  
+
+# Conventions  
+
+The paper means Physics from Within: Observer-First Postulates, a Finite-Capacity Spectral Realisation, and Testable Consequences (December 2026). Its postulate labels PO to P5, its notation, and its vocabulary are used here unchanged and unrenumbered. Its equation numbers (1) to (7) are unaffected by this document, which in- troduces no numbered display. Reference numbers continue the paper's list: entries \[1\] to \[28\] are as they stand there, and \[29\] to \[38\] are new to this document.  
+Derived conditional  
+The status vocabulary is fixed: Derived Prior art applied Asserted and Open. De- rived means the result follows from the postulates and stated prior art with no further input. Derived condition- al means it follows given a named hypothesis that the postulates do not supply. Prior art applied means the mathematics is older than the framework and independent of it, and the framework's contribution is identifying its input. Asserted means the framework states it without deriving it. Open means the framework neither de- rives it nor asserts it, and records that it does not. No claim in this document is tagged Category (C) in the pa- per's sense; nothing here is a prediction, and nothing here should be entered in the (C) ledger of Section 8 of the paper.  
+  
+  
+<!-- Page 2 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+
+# The Chain at a Glance  
+
+Two tables summarize the full ledger. Table 1 states the seven steps (with Step 6 explicitly split between its un- conditional lemma and its two conditional routes) and the single assertion. Table 2 states the two open premises the chain uses without supplying.  
+
+|   |   |   |   |
+| :-: | :-: | :-: | :-: |
+| \#  | Input  | Result  | Status  |
+| 1  | Third-person description; a tensor product structure on H  | No decomposition is available from within; quantum mechanics and general relativity miss the same sub- system-decomposition input  | Prior art applied  |
+| 2  | Succession given in disclosure; re- tention M (P3)  | A directed relation a\<b; a partial order after quo- tient by mutual disclosure  | Derived  |
+| 3  | a\<b is the causal order of a dis- tinguishing Lorentzian spacetime (01)  | g determined up to \\Omega^{2}; a causal isomorphism is a conformal isometry  | Prior art applied  |
+| 4  | P1 capacity, multiplicative for in- dependent observers; absolute continuity; calibration A=4{l\_{P}}^{2} In N; D=4 (02)  | \\Omega^{D-2}=4{l\_{p}}^{2}\\rho in general D, reducing to \\Omega^{2}=4{l\_{P}}^{2}\\rho in D=4, with p a capacity density against geometric area  | Derived conditional  |
+| 5  | Lorentzian metric, D=4 (O2), \\nabla\_{\\mu}T^{\\mu\\nu}=0 second-order field equations  | G\_{\\mu\\nu}+\\Lambda g\_{\\mu\\nu}=8\\pi G\~T\_{\\mu\\nu}, with G and A measured  | Derived conditional  |
+| 6a 6d  | Retention order (Step 2); condi- tioning requires a retained record Lemma 6a, P1 finite-dimensional Type I projection generation, Lahti \[30\], joint-measurability bridge  | No conditioning and no signalling between retention- incomparable disclosures Primary finite-capacity route: \[A(R), A(R')\] = 0 for incomparable (spacelike) regions R, R' without pointwise QFT fields  | Derived Derived conditional  |
+|  |  |  |  |
+| 6c  | Lemma 6a, spacelike separation (01), smeared-field generation, P4 order gluing, Soulas \[29\] P1 finite capacity; continuum QFT local algebras are Type III\_{1}  | Graded QFT route: \[A(R), \\mathcal{A}(R^{\\prime})\]\_{\\pm}=0 for space- like-separated regions R, R'  | Derived conditional  |
+| 7  |  | Type III\_{1} obstruction does not arise in the finite-capa- city Type I setting; finite trace and finite entropy are available from the start  | Derived  |
+| A  | P5: concentration of collective geometric observables at large C  | Undisclosed geometry occupies the stationary-action saddle; variance scaling as 1/C  | Asserted  |
+
+  
+Table 1: The seven steps (with Step 6 cleanly partitioned into 6a, primary finite-capacity route 6d, and graded QFT route 6c) and the single assertion.  
+
+|   |   |   |   |
+| :-: | :-: | :-: | :-: |
+| Premise  | Content  | Used in  | Status  |
+| 01  | The disclosure order is the causal order of a distinguishing Lorentzi- an spacetime, not a bare succession  | Steps 3 and 6 (6c, and geometric reading of  | Open  |
+|  |  | 6d)  |  |
+
+  
+2  
+  
+  
+<!-- Page 3 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+
+|   |   |   |   |
+| :-: | :-: | :-: | :-: |
+| Premise  | Content  | Used in  | Status  |
+| 02  | D=4 (four spacetime dimensions)  | Steps 4 and 5  | Open  |
+
+  
+Table 2: The two premises the chain uses without supplying. Both are examined in Section 11.  
+
+# 1\. Non-Closure  
+
+Postulate link: P0, P1, P3. Status: Prior art applied Established elsewhere.  
+The first step is not a result of this framework and does not need to be. It states the target. Call a description closed when every quantity its own predictive rules require is either specified in the description or definable from it without further input. Quantum mechanics, as a third-person description, specifies a density operator p on a Hilbert space H. General relativity specifies a manifold with metric and field content, (M, g, Ïˆ), modulo diffeomorphism. Both are candidates for a final description precisely because neither refers to any disclosure of the world. The claim of this step is that neither is closed, and that the input both are missing is the same in kind: a decomposition into subsystems.  
+The argument is the factorization lemma, which is prior art and is summarised here rather than re-derived \[14, 15\]. A tensor product structure on H is an ordered family (n\_{1},...,n\_{k}) with \\prod\_{i}n\_{i}=dim\~dl together with an iso- morphism \\mathbb{H}\\rightarrow\\otimes\_{i}\\mathbb{C}^{n\_{i}} Three facts follow. If dim H = N is prime the set of such structures is empty; if N is composite the unitary group u(xl) acts transitively on those carrying a fixed factorization, so the inequivalent structures of that factorization form U(N)/\\prod\_{i}U(n\_{i}), which for N\\ge4 has more than one element. For every state p and every such structure, p is a state on \\otimes\_{i}\\otimes B(\\mathbb{C}^{n\_{i}}) under the induced isomorphism, and no functional of p alone distinguishes one structure from another. Every subsystem-relative quantity-the entanglement entropy S(\\rho\_{A}) of a factor, the occupation of a mode, whether a region is entangled with its complement is therefore a function on pairs (state, structure) and not on the state alone \[14, 15, 16\].  
+The smallest instance is worth keeping in view. On \\mathbb{C}^{2}\\otimes\\mathbb{C}^{2} the Bell state has S(\\rho\_{A})=1; let V be a unitary car- rying it to 100) and compose the standard structure with V; in the composed structure the same vector is a product state with S=0 The state has not changed and the algebra B(H) has not changed. Only the decompos- ition has.  
+Three consequences follow, in increasing order of what they cost. First, particle, field, mode, and region are not properties of a state; each is a property of the pair (state, observable algebra). In algebraic quantum field theory the assignment of a region R to a subalgebra \\mathcal{A}(R) is part of the theory's data, fixed when the net is specified; the state does not select the net. A third-person description must therefore be supplemented by a decomposition input it cannot supply from within. Second, the measurement problem is a decomposition problem: decoherence and einselection are defined relative to a split \\mathfrak{H=H}\_{s}\\otimes\\mathfrak{H}\_{E} and the same holds for P3, where the channel \\epsilon\_{\\Phi} acts relative to a fixed orthogonal family \\{\\Pi\_{i}\\}. Third, the problem of time has the same shape \[17\]: in a gen- erally covariant theory the Wheeler-DeWitt constraint \\hat{C}|\\Omega\\rangle=0 carries no external t, and identifying a clock subsystem is an extra decomposition input that P2 supplies from the observer.  
+On P0, what third-person physics calls the world is the invariant structure shared across overlapping stand- points, and the overlap is where that invariance is defined. A description that names no standpoint has no over-  
+3  
+  
+  
+<!-- Page 4 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+lap on which to be invariant. Non-closure is the necessary condition for the programme; it is not yet the pro- gramme. The remaining steps test what supplying the decomposition input at the level of disclosure buys.  
+
+# 2\. Order  
+
+Postulate link: P2, P3. Status: Derived Nothing is imported.  
+Disclosure is successive and it is retained. Both halves of that sentence are already in the framework, and to- gether they yield a directed relation on disclosures without any further input.  
+Succession is given in the phenomenology: appearances succeed one another, and the succession is itself dis- closed rather than sitting inside an unappearing container, which is why P2 can deny access to an external clock without stipulating it. Retention is already in the framework as M, the memory record fixed by P3's selective update \\omega\_{i}(X)=\\omega(\\Pi\_{i}X\\Pi\_{i})/\\omega(\\Pi\_{i}). The attunement aperture I is a different object and must not be conflated with M: Î“ is the accessibility filter specifying which distinctions reach the observer at all, whereas M is the record of what has already reached it. The order constructed below is generated by M and not by Î“; an aperture filter can widen or narrow without ordering anything. Even on the modest reading that P3's M is a record of what has already been disclosed, a record is by construction of something earlier.  
+Write a\<b for: a is disclosed before b in a chain of disclosures retained by one observer. The relation is a pre- order: it is reflexive in the weak sense that any disclosure is retained alongside itself, and transitive because re- tention composes (if b retains a, and c retains b, then a chain retaining c retains a through b). Antisymmetry is not automatic, because two disclosures could each appear in the other's chain-the same content reached by two routes so the honest move is to quotient by mutual retention equivalence and work on the resulting partial or- der. Nothing below depends on the representative chosen, and the quotient is what the word order refers to from here on.  
+Why retention is load-bearing rather than decorative: a bare succession gives only a ranking-an index saying which appearance came first-which carries no commitment about whether the earlier one remains available when the later one occurs. Retention removes that freedom. Because the earlier disclosure is held in M when the later one occurs, the later one can be conditioned on the earlier one: a\<b means a is available to b. Everything Step 6 uses is contained in that directedness. Equally important is what the order is not yet: a partial order of re- tention is not yet a Lorentzian causal order with light cones. Passing from retention order to conformal geo- metry is Step 3, and it costs open premise 01.  
+
+# 3\. Order to Conformal Structure  
+
+# Postulate link: P2, P3 through the order; P1 enters only at Step 4. Status: Prior art applied  
+
+If the order is the causal order of a distinguishing Lorentzian spacetime, then the metric is determined up to one positive conformal factor. This is established prior art, and the framework's contribution is solely the identifica- tion of the order that the theorem takes as input.  
+Hawking, King, and McCarthy showed that the path topology induced by a spacetime's causal structure encodes its topological, differential, and conformal structure \[22\]. Malament proved that the class of continuous timelike curves determines spacetime topology, yielding the corollary that every causal isomorphism between past- and  
+4  
+  
+  
+<!-- Page 5 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+future-distinguishing spacetimes is a conformal isometry \[23\]. Equivalently, on such a spacetime the metric is fixed by the causal order up to one positive function of position:  
+g\_{\\mu\\nu}(x)=\\Omega^{2}(x)\\hat{g}\_{\\mu\\nu}(x),  
+with Ä a chosen representative of the conformal class and \\Omega\>0 free.  
+Two caveats must remain explicit. First, the theorem is a uniqueness statement, not an existence statement: it does not construct a smooth manifold from an abstract partial order. Passing from a retention partial order to a distinguishing Lorentzian manifold is open premise 01, which P0-P5 do not supply. Second, the hypothesis re- quires a distinguishing partial order with incomparable elements, not the total order of a single observer's solit- ary chain. Read cleanly, Step 3 converts a premise into a theorem and charges 01 openly to Table 2: a conform- al class fixes ratios of lengths everywhere, leaving only a single positive scale function \\Omega(x).  
+
+# 4\. Capacity to the Conformal Factor  
+
+Postulate link: P1 (first use of capacity), P4 (overlap caveat). Status: Derived conditional Conditional on absolute con- tinuity and D=4 (02).  
+Step 3 leaves the positive scale factor \\Omega(x) undetermined: a conformal class fixes ratios of lengths, not absolute scale. P1 supplies the unit as a count. P1 assigns each admissible boundary \\partial R a finite capacity N\_{\\partial R} and defines the dimensionless relational area \\tilde{A}(\\partial R)=ln\~N\_{\\partial R}. Capacities multiply for independent observers, N\_{O\_{1}O\_{2}}=N\_{O\_{1}} N\_{O\_{2}} so their logarithms add. This additivity applies strictly to independently disclosed boundary parts; for overlapping standpoints, P4's shared overlap subalgebra \\mathcal{A}\_{OO^{\\prime}}\\subseteq\\mathcal{A}\_{O}\\cap\\mathcal{A}\_{O^{\\prime}} governs the relation, and multi- plicativity is asserted only for independent ones.  
+Grant additivity on a o-algebra of boundaries, and the argument is short. An additive, non-negative set function on boundaries is a measure. If that measure is absolutely continuous with respect to the codimension-2 geomet- ric area element d\\hat{A} induced by the representative metric Ä, the Radon-Nikodym theorem \[37\] supplies a non- negative capacity density p:  
+ln\~N\_{\\partial R}=\\int\_{\\partial R}\\rho(x)d\\hat{A}.  
+P1's infrared calibration identifies physical boundary area as A=4{l\_{P}}^{2} In N, giving dA=4{l\_{P}}^{2}\\rho(x)d\\hat{A} . Now check the dimensional scaling carefully: under a Weyl rescaling g\_{\\mu\\nu}=\\Omega^{2}\\hat{g}\_{\\mu\\nu} in D spacetime dimensions, a codimension-2 surface area element scales as dA=\\Omega^{D-2}d\\hat{A}. Equating the two gives:  
+\\Omega^{D-2}(x)=4{l\_{P}}^{2}\\rho(x)\\Rightarrow\\Omega^{2}(x)=4{l\_{P}}^{2}\\rho(x) (for D=4, premise O2).  
+Thus open premise O2 (D=4) enters explicitly here as well as in Step 5 (recorded in Table 2). Physically, \\rho(x) is the density of distinctions admitted by the aperture per unit reference area; where p varies, the local metric scale varies with it.  
+Four honest limitations govern this step. First, if the class of finite-capacity boundaries fails to form a o-algebra, Radon-Nikodym cannot apply. Second, In N could fail to be absolutely continuous with respect to d\\hat{A} (for in-  
+5  
+  
+  
+<!-- Page 6 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+stance, concentrating finite capacity on a set of measure zero). Third, multiplicativity covers independent de- compositions and leaves overlapping parts to P4. Fourth, nothing in P1 guarantees that the Radon-Nikodym density \\rho(x) is smooth; where p is rough, \\Omega^{2} inherits that roughness, whereas Steps 5 and 6 assume smoothness. Finally, {l\_{P}}^{2} is an infrared calibration constant rather than a microscopic derivation, having the same measured status as G in general relativity.  
+
+# 5\. Lovelock  
+
+Postulate link: P1 through the arena only. Status: Derived conditional Conditional on D=4 (O2) and second-order field equations.  
+Steps 3 and 4 deliver a Lorentzian metric on a four-dimensional manifold, but not its field equation. In four di- mensions, Lovelock's theorem proves that the only symmetric, divergence-free rank-two tensor concomitant of the metric and its first two derivatives is a linear combination of the Einstein tensor and the metric itself \[24, 26\]; equivalently, the only second-order Euler-Lagrange equations built from g\_{\\mu\\nu} and its first two derivatives are Einstein's equations with a cosmological term. Local stress-energy conservation \\triangledown\_{\\mu}T^{\\mu\\nu}=0 then fixes the form of the equation up to two measured constants:  
+GÎ¼Î½ + Î›9 Î¼Î½  
+\= 8Ï€G T  
+Î¼Î½  
+Counted honestly, Step 5 uses two hypotheses that PO-P5 do not derive: four spacetime dimensions (O2, since in D\>4 higher Lovelock tensors survive \[25\]) and restriction to second-order field equations (which excludes fourth-order curvature-squared dynamics). Neither G nor A is derived here. The framework's contribution is solely that Steps 3-4 deliver the exact smooth Lorentzian arena to which Lovelock's theorem applies.  
+
+# 6\. Retention to Microcausality  
+
+Postulate link: P1 (algebraic setting), P2 & P3 (retention order), P4 (standpoint gluing). Status: 6a: Derived 6d & 6c: Derived conditional (see explicit hypothesis ledger below).  
+Microcausality-the statement that the observable algebras of spacelike-separated regions commute-is nor- mally an axiom of algebraic quantum field theory \[32\] or a condition on Wightman fields \[38\]. Step 6 shows that microcausality can be obtained as a consequence of retention. Because the step carries the heaviest structur- al weight in the document, its status is split cleanly: Lemma 6a is unconditionally Derived from P3; the finite- dimensional projection-commutativity route (6d) is elevated as the primary finite-capacity derivation native to P1; and the pointwise QFT route via Soulas's theorem (6c) supplies the graded bosonic/fermionic extension conditional on smeared-field generation and background transfer. Spacelike separation is defined once the re- tention order is identified with a Lorentzian causal order via Step 3 (inheriting 01).  
+
+# 6a. Retention Implies No-Signalling Between Incomparable Disclosures  
+
+A disclosure a carries a finite-dimensional algebra \\mathcal{A}\_{a} of observables acting on H together with an assigned state. Say that a conditions b when the expectation of some observable in A\_{b} depends on which record of a is held; say that a signals to b when varying what is disclosed at a can vary the statistics at b.  
+6  
+  
+  
+<!-- Page 7 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+Lemma 6a (Derived). Let a and b be disclosures such that neither a\<b nor b\<a. Then no conditioning of b on a is possible, and a cannot signal to b.  
+Argument. Conditioning b on a requires holding a record of a at the disclosure of b. Holding a record of a at b is retention of a by b, which by Step 2 means a\<b contradicting incomparability. If the depend- ence runs through intermediate disclosures a\<c\_{1}\<...\<b , transitivity of retention again gives a\<b. Hence no conditioning of b on a is possible, and since signalling requires conditioning, a cannot signal to b.  
+This short argument relies on one explicit scope commitment: conditioning is the only mechanism by which one disclosure constrains another. Three alternative relations are excluded without paradox: (i) a common past or common later retention correlates a and b without either constraining the other; (ii) a shared non-product state produces statistical correlation rather than dynamical constraint; and (iii) PO-P5 admit no pairwise superselec- tion constraint beyond the global Wheeler-DeWitt condition \\hat{C}|\\Omega\\rangle=0 Notice also that Lemma 6a is about what is possible across all admissible states (not merely in one special joint eigenstate), and applying it across dis- tinct observers uses P4's gluing of retention orders along shared overlap subalgebras \\mathcal{A}\_{OO^{\\prime}}\\subseteq\\mathcal{A}\_{O^{\\prime}} (where trivial overlap simply renders the disclosures incomparable).  
+
+# 6d. Primary Finite-Capacity Route: Joint Measurability and Projection Generation  
+
+Inside P1's finite-dimensional Type I setting, the cleanest bridge from Lemma 6a to operator commutativity re- quires no pointwise quantum fields and no Minkowski background. Two observables are jointly measurable when a single experimental procedure yields both marginals with no ordering between them. For sharp observ- ables (projection-valued measures), Lahti's classical equivalence theorem \[30\] establishes that six conditions coincide identically: two PVMs commute if and only if they are commensurable, coexistent, functionally coex- istent, possess a biobservable, or possess a joint observable (see also Summers \[31\]).  
+Proposition 6d (Derived conditional Primary Finite-Capacity Route). Let A(R) and \\mathcal{A}(R^{\\prime}) be fi- nite-dimensional Type I local algebras (P1) assigned to retention-incomparable regions R and R'. Assum- ing that the impossibility of mutual conditioning (Lemma 6a) implies joint measurability of all pairs of sharp observables (projections) in \\mathcal{A}(R) and \\mathcal{A}(R^{\\prime}) then:  
+\[A(R), \\mathcal{A}(R^{\\prime})\]=0.  
+Argument. By Lemma 6a, no sharp observable in \\mathcal{A}(R) can condition any sharp observable in \\mathcal{A}(R^{\\prime}), nor vice versa. Under the joint-measurability identification, every pair of projections P\\in\\mathcal{A}(R) and Q\\in \\mathcal{A}(R^{\\prime}) is jointly measurable; by Lahti's equivalence \[30\], \[P,Q\]=0. Because every finite-dimensional von Neumann algebra \\mathcal{A}\\cong\\oplus\_{k}M\_{n\_{k}}(\\mathbb{C}) is linearly generated by its projections (spectral theorem), com- mutativity on all projection pairs extends identically to the full algebras: \[ \\mathcal{A}(R) \\mathcal{H}(R^{\\prime})\]=0.  
+Elevating Route 6d to the primary finite-capacity derivation makes the exact vulnerability transparent: while joint measurability can hold without commutativity for unsharp POVMs, restricting to projection-valued meas- ures is completely exact here because P1's finite-dimensional Type I algebras are generated by their projections. The single point a referee should test is the operational identification of no mutual conditioning across all states with joint measurability of sharp observables.  
+7  
+  
+  
+<!-- Page 8 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+
+# 6b & 6c. Graded QFT Route via Soulas's Theorem  
+
+To obtain the graded relation (commutator for bosonic fields, anticommutator for fermionic fields) in a field- theoretic setting, we combine Lemma 6a with Soulas \[29\]. Soulas proves two related results: (i) in finite-dimen- sional quantum mechanics on a fixed bipartite split, no-signalling, its restriction to ideal projective measure- ments, and factorization of the evolution operator are mutually equivalent; and (ii) in relativistic quantum field theory for ideal pointwise measurements implemented in the projection-postulate sense, non-selective no-sig- nalling between spacelike-separated points implies graded microcausality, \[Ğ¤(x), \\Phi^{\\dagger}(y)\]\_{\\pm}=0 for spacelike \[29\]. Notice that P3's non-selective channel \\epsilon\_{\\Phi}^{c} at \\Phi=1 is an ideal projective LÃ¼ders channel matching Soulas's measurement idealization.  
+x-y  
+Proposition 6c (Derived conditional Graded QFT Route). Let the net A be indexed by causal re- gions of a distinguishing Lorentzian spacetime (01), let its local algebras be finite-dimensional (P1) and generated by smeared fields supported in their regions, and grant P4's order gluing plus transfer of Soulas's theorem \[29\] to the derived causal background. Then for spacelike-separated regions R and R':  
+\[A(R), \\mathcal{A}(R^{\\prime})\]\_{\\pm}=0  
+Counting hypotheses honestly: Proposition 6c is explicitly tagged Derived conditional because it depends on 01, smeared-field generation (not derived from P0-P5), P4 order gluing, and transferring Soulas's fixed-back- ground QFT proof onto a derived spacetime. Meanwhile, a famous continuum obstruction-that general local- algebra operations in Type III QFT defeat a no-signalling theorem even given microcausality \[36\] is avoided inside P1's finite-dimensional Type I setting, connecting directly to Step 7.  
+
+# 6e. Entanglement Preserved  
+
+Does Step 6 collapse spacelike-separated regions to unentangled product states? No. Commutativity is an oper- ator condition, never a state restriction. For finite-dimensional commuting factors \\mathcal{A}(R)\\subseteq\\mathcal{H}(R^{\\prime})^{\\prime}, the algebra they generate is their algebraic (or graded) tensor product, which admits every entangled state-including max- imally entangled Bell states. In continuum QFT the Reeh-Schlieder theorem \[34\] and Summers-Werner max- imal Bell violations \[35\] live entirely inside commuting local algebras. Retention forbids signalling across spacelike separation while leaving common-past Bell correlations completely untouched.  
+
+# 6f. What Step 6 Delivers  
+
+Taken together, Lemma 6a and Routes 6d/6c convert microcausality from an unexplained textbook axiom into a consequence of retention (P3) plus finite-dimensional Type I projection structure (P1). Even with its conditional bridges explicitly logged, it remains the single strongest structural result of the observer-first programme. No claim is made to derive spin-statistics here.  
+
+# 7\. Finite Capacity and the Horizon Problem  
+
+Postulate link: P1 alone. Status: Derived (within the finite-capacity Type I setting).  
+8  
+  
+  
+<!-- Page 9 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+The third breakdown of the view from nowhere is ultraviolet divergence of entanglement entropy at horizons. In continuum quantum field theory, local algebras of bounded regions are Type III\_{1} von Neumann factors admit- ting no finite trace and no normal density matrices \[32, 33\]. Chandrasekaran, Longo, Penington, and Witten (CLPW) resolved this for de Sitter horizons by adjoining an observer's clock via a crossed product with the modular automorphism group, converting the Type III\_{1} algebra into a Type II factor with finite renormalized en- tropy \[2\] (extended in \[1\], with a Type I approximation in \[3\]).  
+In the present framework, finite capacity (P1) dissolves the obstruction before it arises rather than taming it after the fact. Because P1 specifies \\mathcal{A}\_{O}\\cong\\oplus\_{k}M\_{n\_{k}}(\\mathbb{C}) with N\_{O}=dim\\mathcal{H}\_{O}\<\\infty, every local algebra is finite-di- mensional Type I by definition, carrying an ordinary finite matrix trace and finite von Neumann entropy from the start. The observer's clock (P2) and finite capacity (P1) thus do cleanly separated work.  
+Two strict boundaries keep this claim honest. First, this is a dissolution, not a derivation of CLPW's Type II\_{1}\\rightarrow Type II crossed-product theorem. Second, dissolution carries a continuum-limit price: in Physics from Within, numerical continuum-scaled matrix-trace audits have now been pushed up to K\_{max}=10(64,768D), showing smooth 1/K\_{max} convergence to c\_{EH}/k\_{W}=37.128\\pm0.303 (implied \\Lambda\_{PQG}\\approx3.11\\times10^{17}GeV), yet finite-trunca- tion convergence up to K\_{max}=10 is still not a rigorous analytic construction of continuum quantum field the- ory. Until an analytic continuum limit exists, Step 7 stands strictly as a theorem of the finite-capacity Type I the- ory.  
+
+# 8\. The Assertion (P5)  
+
+Postulate link: P5. Status: Asserted No derivation exists here or in the paper.  
+P5 asserts that what is undisclosed is bound by the global constraint \\hat{C}|\\Omega\\rangle=0 with collective constraint multi- plicity C\\ge1, such that conditional expectations of coarse-grained geometric observables concentrate onto clas- sical stationary-action trajectories at variance scaling as 1/C Applied to gravity, P5 asserts that unobserved cos- mic geometry occupies the classical saddle of Lovelock's field equations. Steps 3-5 fix the arena and the form of the equation; they do not force actual geometry to solve it. That dynamical step is met strictly by assertion.  
+Discharging P5 requires three distinct derivations not yet achieved: (1) a genuine concentration theorem deriv- ing 1/C variance suppression from P1's finite-capacity algebra and constraint structure; (2) an identification proving that the concentrating collective geometric observable matches the Lovelock variational functional of Step 5; and (3) a proof that 1/C-rather than another function of capacity-governs the semiclassical expansion (the paper's minisuperspace runs, Var(a)\\propto C^{-1.003} and Var(\\beta)\\propto C^{-0.977} remain illustrations rather than deriv- ations). Crucially, Steps 1-7 are structured so they do not depend on P5: the arena, the equation form, the local algebraic net, and microcausality stand independently of whether P5 holds.  
+
+# 9\. The Single Object - Two-Layer Resolution of Abelian Collapse  
+
+What the seven steps jointly describe is one two-layer mathematical object and stating both layers distinctly resolves a fatal algebraic trap that would otherwise collapse quantum noncommutativity.  
+9  
+  
+  
+<!-- Page 10 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+Why Naive Causal Isotony Collapses to Classicality (and How P3 Prevents It): Suppose one wrote naive causal isotony for the full observable algebras along the retention order: z\<x\\Rightarrow\\mathcal{A}\_{z}\\subseteq\\mathcal{A}\_{x}. Consider two spacelike-separated (incompar- able) disclosures x and y lying in the causal future of a common past disclosure z(z\<x and z\<y). Pick any two observ- ables A, B\\in\\mathcal{A}\_{z}. Naive causal isotony would place A\\in\\mathcal{A}\_{x} and B\\in\\mathcal{A}\_{y}, whereupon microcausality \[ \\mathcal{A}\_{x},\\mathcal{A}\_{y}\]\_{\\pm}=0 would immediately force \[A,B\]=0 (or \\{A,B\\}=0\\Rightarrow A^{2}=0) for every pair in A\_{z}-collapsing every past algebra into an abelian (purely classical) algebra and destroying quantum theory\!  
+The cure is already built into P3's distinction between the full local observable algebra A(R) and its commutat- ive classical record subalgebra M(R)\\subseteq\\mathcal{A}(R) (generated by records \\{R\_{i}\\} obeying \[R\_{i},R\_{j}\]\\approx0):  
+Layer 1 - The Local Quantum Net \\mathcal{A}(R) (Ordered by Region Inclusion): Indexed by causal regions R of the distinguishing Lorentzian spacetime (Steps 3-4), each region carries a finite-dimensional Type I von Neu- mann algebra \\mathcal{A}(R)\\cong\\oplus\_{k}M\_{n\_{k}}(\\mathbb{C}) acting on IX (P1). The quantum net satisfies standard AQFT region-inclu- sion isotony, R\_{1}\\subseteq R\_{2}\\Rightarrow\\mathcal{A}(R\_{1})\\subseteq\\mathcal{A}(R\_{2}) (not past-to-future inclusion), and obeys microcausality \[\\mathcal{A}(R), \\mathcal{A}(R^{\\prime})\]\_{\\pm}=0 whenever R and R' are spacelike-separated (Step 6). Full quantum noncommutativity survives in- tact at every locus.  
+Layer 2 The Retained Record Subalgebras M\_{x}\\subseteq\\mathcal{A}(R\_{x}) (Ordered by Causal Retention \<): What propagates forward along the directed causal retention order ( z\<x and z\<y is strictly the classical record subalgebra M\_{z}\\subseteq M\_{x} and M\_{z}\\subseteq M\_{y} Applying the diamond argument above now yields a consistency theorem rather than a contradiction: any subalgebra M\_{z} that can be redundantly retained in two spacelike-separated fu- ture disclosures x and y must satisfy \[ M\_{z},M\_{z}\]=0-it must be commutative (classical)\! Quantum no-cloning and the classicality of broadcast records emerge automatically from the compatibility of retention and micro- causality.  
+10  
+  
+  
+<!-- Page 11 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+Layer 2: Retention Order \< (Classical Records M)  
+u(M\_{u})  
+x(M\_{x})  
+incomparable \[M\_z, M\_z\] = 0 (broadcastable)  
+y(M\_{y})  
+induces causal metric  
+z(M\_{\\\_}z\\subseteq M\_{x},M\_{y})  
+Layer 1: Local Quantum Net A(R) (Region Inclusion)  
+Enclosing Region R\_tot: A(Rx), A(Ry), A(R\_z) CA(R\_tot)  
+\\mathcal{A}(R\_{x}) non-commutative MCA(R)  
+\[A(Rx), A(R)\]Â± = 0 spacelike (Step 6)  
+\\mathcal{A}(R\_{y})  
+non-commutative M, CA(R)  
+A(R\_{\\\_}z)  
+A(R\_z) A(Rx), A(R) (no abelian collapse)  
+order \< = metric read one way capacity = dim\_R read another microcausality = incompatible quantum algebras commute while only classical M\_z broadcasts  
+11  
+Figure 1 (Corrected Two-Layer Single Object): Left: The causal retention order \< propagates classical record subalgebras M\_{z} \\subseteq M\_{x^{\\prime}},M\_{y} forward from a common past z to spacelike-separated x and y; compatibility with microcausality forces broadcastable records M\_{z} to be abelian. Right: Full finite-dimensional Type I quantum observable algebras \\mathcal{A}(R) obey standard AQFT region- inclusion isotony (R\_{1}\\subseteq R\_{2}\\Rightarrow\\mathcal{A}(R\_{1})\\subseteq\\mathcal{A}(R\_{2})) rather than past-to-future inclusion, keeping \\mathcal{A}(R\_{z}) fully non-commutative while \[\\mathcal{A}(R\_{x}), \\mathcal{A}(R\_{y})\]\_{\\pm}=0 holds for spacelike-separated regions.  
+{l\_{P}}^{2}  
+Read together, the pair (order \<, capacity N) fixes the metric up to (Steps 3â€“4); the local quantum net \\mathcal{A}(R) supplies finite-dimensional Type I observables with finite entropy (Step 7) and derived microcausality (Step 6); and classical records M\_{x}\\subseteq\\mathcal{A}(R\_{x}) propagate along \< without triggering abelian collapse.  
+
+# 10\. What This Establishes, and What It Does Not  
+
+What the chain establishes (four structural results): (1) Given a four-dimensional Lorentzian metric, local conservation, and second-order equations, the gravitational field equation can only be Einstein's up to two measured constants (Step 5). (2) Given O1 and absolute continuity of capacity in D=4. the pair (retention or- der, capacity) determines the metric pointwise up to (Steps 3â€“4). (3) Within the finite-capacity Type I set-  
+{l\_{P}}^{2}  
+ting, the Type III\_{1} horizon divergence does not arise (Step 7) and non-commutative local algebras coexist cleanly with broadcastable classical records without abelian collapse (Section 9). (4) Retention generates no- signalling between incomparable disclosures unconditionally (Lemma 6a), which lifts to microcausality via fi- nite-dimensional projection generation (Route 6d) or graded QFT fields (Route 6c).  
+What the chain does not establish (seven open boundaries): (1) It does not derive that actual unobserved geometry solves Einstein's equations; that dynamical saddle concentration is P5, which remains Asserted. (2) It does not derive D=4 (open premise O2, entering Steps 4 and 5). (3) It does not derive G, A, or micro- {l\_{P}}^{2} scopically. (4) It does not construct an analytic continuum QFT limit; although numerical continuum scaling in Physics from Within has been verified up to K\_{max}=10(64,768D) an analytic continuum net remains open. (5) Route 6c does not independently prove the transfer of Soulas's fixed-background QFT theorem onto a derived spacetime (which is why Route 6d is elevated as the native finite-capacity route). (6) It does not derive spin-  
+  
+  
+<!-- Page 12 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+statistics, the complex field C, or the C^{\*} -algebraic structure while excluding all five countermodels. (7) It con- tains zero new Category (C) empirical predictions.  
+
+# 11\. The Two Open Premises  
+
+# 01: Why the Order Is Lorentzian Causal, Rather Than a Bare Succession  
+
+Step 3-and through it the geometric reading of Step 6-requires the retention order to be the causal order of a distinguishing Lorentzian spacetime rather than a bare linear succession. Two partial candidates exist within the postulates, neither yet a proof. First, P1 defines capacity on boundaries, and a boundary separates; whether the separation lattice of finite-capacity boundaries necessarily organizes into a Lorentzian cone structure is the sharpest open mathematical question of the chain. Second, P4's shared overlap condition (\\mathcal{A}\_{OO^{\\prime}}\\subseteq\\mathcal{A}\_{O^{\\prime}} non-trivial for overlapping standpoints) forces partial overlap rather than a single observer's total order-sup- plying incomparability, though not yet null cones. O1 therefore remains squarely open.  
+
+# 02: Why Four Dimensions  
+
+Four dimensions enters at both Step 4 (where codimension-2 area scaling \\Omega^{D-2} becomes \\Omega^{2}) and Step 5 (where Lovelock's theorem uniquely singles out the Einstein tensor plus \\Lambda g\_{\\mu\\nu}). Nothing in P0â€“P5 derives D=4. and the companion paper's choice of the minimal discrete-series doubleton of so(4,2) likewise presupposes 3+1 di- mensions. In this respect the framework sits in standard company alongside causal set theory, causal dynamical triangulations, loop quantum gravity, and compactified string theory-none of which derives D=4 from noth- ing-and claims no advantage over them on this point. Recording O2 as an empirical inheritance keeps the ledger exact.  
+
+# References  
+
+|   |
+| :-: |
+| \[1\] E. Witten, Gravity and the crossed product, JHEP 10 (2022) 008, arXiv:2112.12828.  |
+| \[2\] V. Chandrasekaran, R. Longo, G. Penington, and E. Witten, An algebra of observables for de Sitter space, JHEP 02 (2023) 082, arXiv:2206.10780.  |
+| \[3\] R. M. Soni, A Type I approximation of the crossed product, JHEP 01 (2024) 123, arXiv:2307.12481.  |
+| \[4\] T. Jacobson, Thermodynamics of spacetime: the Einstein equation of state, Phys. Rev. Lett. 75 (1995) 1260, gr-qc/9504004.  |
+| \[5\] \[ 6\] L. Chataignier, P. A. HÃ¶hn, M. Lock, and F. M. Mele, Relational dynamics with periodic clocks, New J. Phys. 28 (2026) 034504, arXiv:2409.06479. C. GaÃŸ and H. C. Steinacker, Induced gravity and one-loop effective action in the IKKT matrix model, Phys. Rev. D 113 (2026) 024050.  |
+|  |
+| \[7\] A. H. Chamseddine, A. Connes, and W. D. van Suijlekom, Inner fluctuations in noncommutative geometry without the first order condition, JHEP 11 (2013) 132, arXiv:1304.8050.  |
+| \[8\] K. van den Dungen, Krein spectral triples and the fermionic action, Math. Phys. Anal. Geom. 19 (2016) 4, arXiv:1505.01939.  |
+| \[9\] J. D. Bekenstein and V. F. Mukhanov, Spectroscopy of the quantum black hole, Phys. Lett. B 360 (1995) 7, gr-qc/9505012.  |
+| \[10\] V. Cardoso, E. Franzin, A. Maselli, P. Pani, and G. Raposo, Testing strong-field gravity with tidal Love numbers, Phys. Rev. D 95  |
+| (2017) 084014, arXiv:1701.01116.  |
+
+  
+\[11\] R. Wen, L. Hergt, N. Afshordi, and D. Scott, Testing the cosmological glitch with DESI DR2 and CMB, arXiv:2609.40176 (2026).  
+12  
+  
+  
+<!-- Page 13 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+\[12\] S. Balamurugan et al., Unified classification of observable spacetime fluctuations in laser interferometers, Nature Communica- tions (2026).  
+\[13\] S. M. Vermeulen et al. (GQUEST Collaboration), Photon-counting interferometry to detect geontropic space-time fluctuations with GQUEST, Phys. Rev. X 15 (2025) 011034.  
+\[14\] P. Zanardi, Virtual quantum subsystems, Phys. Rev. Lett. 87 (2001) 077901, arXiv:quant-ph/0103030.  
+\[15\] P. Zanardi, D. A. Lidar, and S. Lloyd, Quantum tensor product structures are observable-induced, Phys. Rev. Lett. 92 (2004) 060402, arXiv:quant-ph/0308043.  
+\[16\] S. M. Carroll and A. Singh, Quantum mereology: factorizing Hilbert space into subsystems with quasi-classical dynamics, Phys. Rev. A 103 (2021) 022213, arXiv:2005.12938.  
+\[17\] C. J. Isham, Canonical quantum gravity and the problem of time, in Integrable Systems, Quantum Groups, and Quantum Field Theories (Kluwer, Dordrecht, 1993), arXiv:gr-qc/9210011.  
+\[18\] G. C. Ghirardi, A. Rimini, and T. Weber, Unified dynamics for microscopic and macroscopic systems, Phys. Rev. D 34 (1986) 470.  
+\[19\] K. J. McQueen, Four tails problems for dynamical collapse theories, Stud. Hist. Phil. Mod. Phys. 49 (2015) 10.  
+\[20\] S. D. Bartlett, T. Rudolph, and R. W. Spekkens, Reference frames, superselection rules, and quantum information, Rev. Mod. Phys. 79 (2007) 555, arXiv:quant-ph/0610030.  
+\[21\] C. Rovelli, Relational quantum mechanics, Int. J. Theor. Phys. 35 (1996) 1637, arXiv:quant-ph/9609002.  
+\[22\] S. W. Hawking, A. R. King, and P. J. McCarthy, A new topology for curved space-time which incorporates the causal, differen- tial, and conformal structures, J. Math. Phys. 17 (1976) 174.  
+\[23\] D. B. Malament, The class of continuous timelike curves determines the topology of spacetime, J. Math. Phys. 18 (1977) 1399. \[24\] D. Lovelock, The uniqueness of the Einstein field equations in a four-dimensional space, Arch. Rational Mech. Anal. 33 (1969) 54.  
+\[25\] D. Lovelock, The Einstein tensor and its generalizations, J. Math. Phys. 12 (1971) 498.  
+\[26\] D. Lovelock, The four-dimensionality of space and the Einstein tensor, J. Math. Phys. 13 (1972) 874.  
+\[27\] P. Touboul et al. (MICROSCOPE Collaboration), MICROSCOPE mission: first results of a space test of the equivalence prin- ciple, Phys. Rev. Lett. 119 (2017) 231101, arXiv:1712.01176.  
+\[28\] C. M. Will, The confrontation between general relativity and experiment, Living Rev. Relativity 17 (2014) 4, arXiv:1403.7377.  
+\[29\] A. Soulas, A proof that no-signalling implies microcausality in quantum field theory, Found. Phys. 55 (2025) 22, arXiv: 2309.07715.  
+\[30\] P. Lahti, Coexistence and joint measurability in quantum mechanics, Int. J. Theor. Phys. 42 (2003) 893.  
+\[31\] S. J. Summers, On the independence of local algebras in quantum field theory, Rev. Math. Phys. 2 (1990) 201.  
+\[32\] R. Haag, Local Quantum Physics: Fields, Particles, Algebras, 2nd ed. (Springer, Berlin, 1996).  
+\[33\] J. Yngvason, The role of type III factors in quantum field theory, Rep. Math. Phys. 55 (2005) 135.  
+\[34\] H. Reeh and S. Schlieder, Bemerkungen zur UnitÃ¤rÃ¤quivalenz von lorentzinvarianten Feldern, Nuovo Cimento 22 (1961) 1051.  
+\[35\] S. J. Summers and R. Werner, Maximal violation of Bell's inequalities is generic in quantum field theory, Comm. Math. Phys. 110 (1987) 247.  
+\[36\] M. RÃ©dei and G. Valente, How local are local operations in local quantum field theory?, Stud. Hist. Phil. Sci. B 41 (2010) 346. \[37\] P. R. Halmos, Measure Theory (Van Nostrand, New York, 1950), Graduate Texts in Mathematics 18.  
+\[38\] R. F. Streater and A. S. Wightman, PCT, Spin and Statistics, and All That (Benjamin, New York, 1964; Princeton University Press, 2000).  
+13  "Bhttps://drive.google.com/open?id=1EiNBz0d3avwt7gmeLIaUxmtqrPi2W2kG*#
+!1EiNBz0d3avwt7gmeLIaUxmtqrPi2W2kG2application/pdfr ‚ ²‚ÂÛ<!-- Page 1 of 13 -->  
+  
+
+# From Disclosure to Quantum Gravity: A Derivation in Seven Steps  
+
+Revised Edition (Rev. 2 - Abelian-Collapse Resolution, Split Step-6 Accounting, and Continuum Sync)  
+Chandan Rai  
+December 2026  
+
+# ABSTRACT  
+
+This document assembles the programme into one chain: seven steps and a single assertion. Steps 1 to 5 are the content of Sections 2 and 3 of the companion paper Physics from Within, compressed to what the argument needs. Step 6 derives microcausality from retention: Lemma 6a derives no-signalling between retention-incomparable disclosures directly from P3; Route 6d elevates finite-dimensional projection commutativity (Lahti) as the primary finite-capacity derivation native to P1; and Route 6c composes Lemma 6a with Soulas's pointwise quantum field theory theorem conditional on smeared-field generation and background transfer. Step 7 dissolves, rather than tames, the Type III\_{1} obstruction to horizon entropy within the finite-capacity Type I setting. The assertion is P5, labelled plainly as an assertion. Three closing sections state the single two-layer object the chain describes separating the commutative retained-record subalgebras M\_{x} propagating along the causal order from the non-commutative local observable algebras \\mathcal{A}(R) ordered by region inclusion, thereby eliminating abelian collapse while exposing a no-cloning / broadcast consistency law-what the chain establishes, and the two premises it leaves open (01 and O2). The document contains no new Category (C) result and no new prediction.  
+
+# Conventions  
+
+The paper means Physics from Within: Observer-First Postulates, a Finite-Capacity Spectral Realisation, and Testable Consequences (December 2026). Its postulate labels PO to P5, its notation, and its vocabulary are used here unchanged and unrenumbered. Its equation numbers (1) to (7) are unaffected by this document, which in- troduces no numbered display. Reference numbers continue the paper's list: entries \[1\] to \[28\] are as they stand there, and \[29\] to \[38\] are new to this document.  
+Derived conditional  
+The status vocabulary is fixed: Derived Prior art applied Asserted and Open. De- rived means the result follows from the postulates and stated prior art with no further input. Derived condition- al means it follows given a named hypothesis that the postulates do not supply. Prior art applied means the mathematics is older than the framework and independent of it, and the framework's contribution is identifying its input. Asserted means the framework states it without deriving it. Open means the framework neither de- rives it nor asserts it, and records that it does not. No claim in this document is tagged Category (C) in the pa- per's sense; nothing here is a prediction, and nothing here should be entered in the (C) ledger of Section 8 of the paper.  
+  
+  
+<!-- Page 2 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+
+# The Chain at a Glance  
+
+Two tables summarize the full ledger. Table 1 states the seven steps (with Step 6 explicitly split between its un- conditional lemma and its two conditional routes) and the single assertion. Table 2 states the two open premises the chain uses without supplying.  
+
+|   |   |   |   |
+| :-: | :-: | :-: | :-: |
+| \#  | Input  | Result  | Status  |
+| 1  | Third-person description; a tensor product structure on H  | No decomposition is available from within; quantum mechanics and general relativity miss the same sub- system-decomposition input  | Prior art applied  |
+| 2  | Succession given in disclosure; re- tention M (P3)  | A directed relation a\<b; a partial order after quo- tient by mutual disclosure  | Derived  |
+| 3  | a\<b is the causal order of a dis- tinguishing Lorentzian spacetime (01)  | g determined up to \\Omega^{2}; a causal isomorphism is a conformal isometry  | Prior art applied  |
+| 4  | P1 capacity, multiplicative for in- dependent observers; absolute continuity; calibration A=4{l\_{P}}^{2} In N; D=4 (02)  | \\Omega^{D-2}=4{l\_{p}}^{2}\\rho in general D, reducing to \\Omega^{2}=4{l\_{P}}^{2}\\rho in D=4, with p a capacity density against geometric area  | Derived conditional  |
+| 5  | Lorentzian metric, D=4 (O2), \\nabla\_{\\mu}T^{\\mu\\nu}=0 second-order field equations  | G\_{\\mu\\nu}+\\Lambda g\_{\\mu\\nu}=8\\pi G\~T\_{\\mu\\nu}, with G and A measured  | Derived conditional  |
+| 6a 6d  | Retention order (Step 2); condi- tioning requires a retained record Lemma 6a, P1 finite-dimensional Type I projection generation, Lahti \[30\], joint-measurability bridge  | No conditioning and no signalling between retention- incomparable disclosures Primary finite-capacity route: \[A(R), A(R')\] = 0 for incomparable (spacelike) regions R, R' without pointwise QFT fields  | Derived Derived conditional  |
+|  |  |  |  |
+| 6c  | Lemma 6a, spacelike separation (01), smeared-field generation, P4 order gluing, Soulas \[29\] P1 finite capacity; continuum QFT local algebras are Type III\_{1}  | Graded QFT route: \[A(R), \\mathcal{A}(R^{\\prime})\]\_{\\pm}=0 for space- like-separated regions R, R'  | Derived conditional  |
+| 7  |  | Type III\_{1} obstruction does not arise in the finite-capa- city Type I setting; finite trace and finite entropy are available from the start  | Derived  |
+| A  | P5: concentration of collective geometric observables at large C  | Undisclosed geometry occupies the stationary-action saddle; variance scaling as 1/C  | Asserted  |
+
+  
+Table 1: The seven steps (with Step 6 cleanly partitioned into 6a, primary finite-capacity route 6d, and graded QFT route 6c) and the single assertion.  
+
+|   |   |   |   |
+| :-: | :-: | :-: | :-: |
+| Premise  | Content  | Used in  | Status  |
+| 01  | The disclosure order is the causal order of a distinguishing Lorentzi- an spacetime, not a bare succession  | Steps 3 and 6 (6c, and geometric reading of  | Open  |
+|  |  | 6d)  |  |
+
+  
+2  
+  
+  
+<!-- Page 3 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+
+|   |   |   |   |
+| :-: | :-: | :-: | :-: |
+| Premise  | Content  | Used in  | Status  |
+| 02  | D=4 (four spacetime dimensions)  | Steps 4 and 5  | Open  |
+
+  
+Table 2: The two premises the chain uses without supplying. Both are examined in Section 11.  
+
+# 1\. Non-Closure  
+
+Postulate link: P0, P1, P3. Status: Prior art applied Established elsewhere.  
+The first step is not a result of this framework and does not need to be. It states the target. Call a description closed when every quantity its own predictive rules require is either specified in the description or definable from it without further input. Quantum mechanics, as a third-person description, specifies a density operator p on a Hilbert space H. General relativity specifies a manifold with metric and field content, (M, g, Ïˆ), modulo diffeomorphism. Both are candidates for a final description precisely because neither refers to any disclosure of the world. The claim of this step is that neither is closed, and that the input both are missing is the same in kind: a decomposition into subsystems.  
+The argument is the factorization lemma, which is prior art and is summarised here rather than re-derived \[14, 15\]. A tensor product structure on H is an ordered family (n\_{1},...,n\_{k}) with \\prod\_{i}n\_{i}=dim\~dl together with an iso- morphism \\mathbb{H}\\rightarrow\\otimes\_{i}\\mathbb{C}^{n\_{i}} Three facts follow. If dim H = N is prime the set of such structures is empty; if N is composite the unitary group u(xl) acts transitively on those carrying a fixed factorization, so the inequivalent structures of that factorization form U(N)/\\prod\_{i}U(n\_{i}), which for N\\ge4 has more than one element. For every state p and every such structure, p is a state on \\otimes\_{i}\\otimes B(\\mathbb{C}^{n\_{i}}) under the induced isomorphism, and no functional of p alone distinguishes one structure from another. Every subsystem-relative quantity-the entanglement entropy S(\\rho\_{A}) of a factor, the occupation of a mode, whether a region is entangled with its complement is therefore a function on pairs (state, structure) and not on the state alone \[14, 15, 16\].  
+The smallest instance is worth keeping in view. On \\mathbb{C}^{2}\\otimes\\mathbb{C}^{2} the Bell state has S(\\rho\_{A})=1; let V be a unitary car- rying it to 100) and compose the standard structure with V; in the composed structure the same vector is a product state with S=0 The state has not changed and the algebra B(H) has not changed. Only the decompos- ition has.  
+Three consequences follow, in increasing order of what they cost. First, particle, field, mode, and region are not properties of a state; each is a property of the pair (state, observable algebra). In algebraic quantum field theory the assignment of a region R to a subalgebra \\mathcal{A}(R) is part of the theory's data, fixed when the net is specified; the state does not select the net. A third-person description must therefore be supplemented by a decomposition input it cannot supply from within. Second, the measurement problem is a decomposition problem: decoherence and einselection are defined relative to a split \\mathfrak{H=H}\_{s}\\otimes\\mathfrak{H}\_{E} and the same holds for P3, where the channel \\epsilon\_{\\Phi} acts relative to a fixed orthogonal family \\{\\Pi\_{i}\\}. Third, the problem of time has the same shape \[17\]: in a gen- erally covariant theory the Wheeler-DeWitt constraint \\hat{C}|\\Omega\\rangle=0 carries no external t, and identifying a clock subsystem is an extra decomposition input that P2 supplies from the observer.  
+On P0, what third-person physics calls the world is the invariant structure shared across overlapping stand- points, and the overlap is where that invariance is defined. A description that names no standpoint has no over-  
+3  
+  
+  
+<!-- Page 4 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+lap on which to be invariant. Non-closure is the necessary condition for the programme; it is not yet the pro- gramme. The remaining steps test what supplying the decomposition input at the level of disclosure buys.  
+
+# 2\. Order  
+
+Postulate link: P2, P3. Status: Derived Nothing is imported.  
+Disclosure is successive and it is retained. Both halves of that sentence are already in the framework, and to- gether they yield a directed relation on disclosures without any further input.  
+Succession is given in the phenomenology: appearances succeed one another, and the succession is itself dis- closed rather than sitting inside an unappearing container, which is why P2 can deny access to an external clock without stipulating it. Retention is already in the framework as M, the memory record fixed by P3's selective update \\omega\_{i}(X)=\\omega(\\Pi\_{i}X\\Pi\_{i})/\\omega(\\Pi\_{i}). The attunement aperture I is a different object and must not be conflated with M: Î“ is the accessibility filter specifying which distinctions reach the observer at all, whereas M is the record of what has already reached it. The order constructed below is generated by M and not by Î“; an aperture filter can widen or narrow without ordering anything. Even on the modest reading that P3's M is a record of what has already been disclosed, a record is by construction of something earlier.  
+Write a\<b for: a is disclosed before b in a chain of disclosures retained by one observer. The relation is a pre- order: it is reflexive in the weak sense that any disclosure is retained alongside itself, and transitive because re- tention composes (if b retains a, and c retains b, then a chain retaining c retains a through b). Antisymmetry is not automatic, because two disclosures could each appear in the other's chain-the same content reached by two routes so the honest move is to quotient by mutual retention equivalence and work on the resulting partial or- der. Nothing below depends on the representative chosen, and the quotient is what the word order refers to from here on.  
+Why retention is load-bearing rather than decorative: a bare succession gives only a ranking-an index saying which appearance came first-which carries no commitment about whether the earlier one remains available when the later one occurs. Retention removes that freedom. Because the earlier disclosure is held in M when the later one occurs, the later one can be conditioned on the earlier one: a\<b means a is available to b. Everything Step 6 uses is contained in that directedness. Equally important is what the order is not yet: a partial order of re- tention is not yet a Lorentzian causal order with light cones. Passing from retention order to conformal geo- metry is Step 3, and it costs open premise 01.  
+
+# 3\. Order to Conformal Structure  
+
+# Postulate link: P2, P3 through the order; P1 enters only at Step 4. Status: Prior art applied  
+
+If the order is the causal order of a distinguishing Lorentzian spacetime, then the metric is determined up to one positive conformal factor. This is established prior art, and the framework's contribution is solely the identifica- tion of the order that the theorem takes as input.  
+Hawking, King, and McCarthy showed that the path topology induced by a spacetime's causal structure encodes its topological, differential, and conformal structure \[22\]. Malament proved that the class of continuous timelike curves determines spacetime topology, yielding the corollary that every causal isomorphism between past- and  
+4  
+  
+  
+<!-- Page 5 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+future-distinguishing spacetimes is a conformal isometry \[23\]. Equivalently, on such a spacetime the metric is fixed by the causal order up to one positive function of position:  
+g\_{\\mu\\nu}(x)=\\Omega^{2}(x)\\hat{g}\_{\\mu\\nu}(x),  
+with Ä a chosen representative of the conformal class and \\Omega\>0 free.  
+Two caveats must remain explicit. First, the theorem is a uniqueness statement, not an existence statement: it does not construct a smooth manifold from an abstract partial order. Passing from a retention partial order to a distinguishing Lorentzian manifold is open premise 01, which P0-P5 do not supply. Second, the hypothesis re- quires a distinguishing partial order with incomparable elements, not the total order of a single observer's solit- ary chain. Read cleanly, Step 3 converts a premise into a theorem and charges 01 openly to Table 2: a conform- al class fixes ratios of lengths everywhere, leaving only a single positive scale function \\Omega(x).  
+
+# 4\. Capacity to the Conformal Factor  
+
+Postulate link: P1 (first use of capacity), P4 (overlap caveat). Status: Derived conditional Conditional on absolute con- tinuity and D=4 (02).  
+Step 3 leaves the positive scale factor \\Omega(x) undetermined: a conformal class fixes ratios of lengths, not absolute scale. P1 supplies the unit as a count. P1 assigns each admissible boundary \\partial R a finite capacity N\_{\\partial R} and defines the dimensionless relational area \\tilde{A}(\\partial R)=ln\~N\_{\\partial R}. Capacities multiply for independent observers, N\_{O\_{1}O\_{2}}=N\_{O\_{1}} N\_{O\_{2}} so their logarithms add. This additivity applies strictly to independently disclosed boundary parts; for overlapping standpoints, P4's shared overlap subalgebra \\mathcal{A}\_{OO^{\\prime}}\\subseteq\\mathcal{A}\_{O}\\cap\\mathcal{A}\_{O^{\\prime}} governs the relation, and multi- plicativity is asserted only for independent ones.  
+Grant additivity on a o-algebra of boundaries, and the argument is short. An additive, non-negative set function on boundaries is a measure. If that measure is absolutely continuous with respect to the codimension-2 geomet- ric area element d\\hat{A} induced by the representative metric Ä, the Radon-Nikodym theorem \[37\] supplies a non- negative capacity density p:  
+ln\~N\_{\\partial R}=\\int\_{\\partial R}\\rho(x)d\\hat{A}.  
+P1's infrared calibration identifies physical boundary area as A=4{l\_{P}}^{2} In N, giving dA=4{l\_{P}}^{2}\\rho(x)d\\hat{A} . Now check the dimensional scaling carefully: under a Weyl rescaling g\_{\\mu\\nu}=\\Omega^{2}\\hat{g}\_{\\mu\\nu} in D spacetime dimensions, a codimension-2 surface area element scales as dA=\\Omega^{D-2}d\\hat{A}. Equating the two gives:  
+\\Omega^{D-2}(x)=4{l\_{P}}^{2}\\rho(x)\\Rightarrow\\Omega^{2}(x)=4{l\_{P}}^{2}\\rho(x) (for D=4, premise O2).  
+Thus open premise O2 (D=4) enters explicitly here as well as in Step 5 (recorded in Table 2). Physically, \\rho(x) is the density of distinctions admitted by the aperture per unit reference area; where p varies, the local metric scale varies with it.  
+Four honest limitations govern this step. First, if the class of finite-capacity boundaries fails to form a o-algebra, Radon-Nikodym cannot apply. Second, In N could fail to be absolutely continuous with respect to d\\hat{A} (for in-  
+5  
+  
+  
+<!-- Page 6 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+stance, concentrating finite capacity on a set of measure zero). Third, multiplicativity covers independent de- compositions and leaves overlapping parts to P4. Fourth, nothing in P1 guarantees that the Radon-Nikodym density \\rho(x) is smooth; where p is rough, \\Omega^{2} inherits that roughness, whereas Steps 5 and 6 assume smoothness. Finally, {l\_{P}}^{2} is an infrared calibration constant rather than a microscopic derivation, having the same measured status as G in general relativity.  
+
+# 5\. Lovelock  
+
+Postulate link: P1 through the arena only. Status: Derived conditional Conditional on D=4 (O2) and second-order field equations.  
+Steps 3 and 4 deliver a Lorentzian metric on a four-dimensional manifold, but not its field equation. In four di- mensions, Lovelock's theorem proves that the only symmetric, divergence-free rank-two tensor concomitant of the metric and its first two derivatives is a linear combination of the Einstein tensor and the metric itself \[24, 26\]; equivalently, the only second-order Euler-Lagrange equations built from g\_{\\mu\\nu} and its first two derivatives are Einstein's equations with a cosmological term. Local stress-energy conservation \\triangledown\_{\\mu}T^{\\mu\\nu}=0 then fixes the form of the equation up to two measured constants:  
+GÎ¼Î½ + Î›9 Î¼Î½  
+\= 8Ï€G T  
+Î¼Î½  
+Counted honestly, Step 5 uses two hypotheses that PO-P5 do not derive: four spacetime dimensions (O2, since in D\>4 higher Lovelock tensors survive \[25\]) and restriction to second-order field equations (which excludes fourth-order curvature-squared dynamics). Neither G nor A is derived here. The framework's contribution is solely that Steps 3-4 deliver the exact smooth Lorentzian arena to which Lovelock's theorem applies.  
+
+# 6\. Retention to Microcausality  
+
+Postulate link: P1 (algebraic setting), P2 & P3 (retention order), P4 (standpoint gluing). Status: 6a: Derived 6d & 6c: Derived conditional (see explicit hypothesis ledger below).  
+Microcausality-the statement that the observable algebras of spacelike-separated regions commute-is nor- mally an axiom of algebraic quantum field theory \[32\] or a condition on Wightman fields \[38\]. Step 6 shows that microcausality can be obtained as a consequence of retention. Because the step carries the heaviest structur- al weight in the document, its status is split cleanly: Lemma 6a is unconditionally Derived from P3; the finite- dimensional projection-commutativity route (6d) is elevated as the primary finite-capacity derivation native to P1; and the pointwise QFT route via Soulas's theorem (6c) supplies the graded bosonic/fermionic extension conditional on smeared-field generation and background transfer. Spacelike separation is defined once the re- tention order is identified with a Lorentzian causal order via Step 3 (inheriting 01).  
+
+# 6a. Retention Implies No-Signalling Between Incomparable Disclosures  
+
+A disclosure a carries a finite-dimensional algebra \\mathcal{A}\_{a} of observables acting on H together with an assigned state. Say that a conditions b when the expectation of some observable in A\_{b} depends on which record of a is held; say that a signals to b when varying what is disclosed at a can vary the statistics at b.  
+6  
+  
+  
+<!-- Page 7 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+Lemma 6a (Derived). Let a and b be disclosures such that neither a\<b nor b\<a. Then no conditioning of b on a is possible, and a cannot signal to b.  
+Argument. Conditioning b on a requires holding a record of a at the disclosure of b. Holding a record of a at b is retention of a by b, which by Step 2 means a\<b contradicting incomparability. If the depend- ence runs through intermediate disclosures a\<c\_{1}\<...\<b , transitivity of retention again gives a\<b. Hence no conditioning of b on a is possible, and since signalling requires conditioning, a cannot signal to b.  
+This short argument relies on one explicit scope commitment: conditioning is the only mechanism by which one disclosure constrains another. Three alternative relations are excluded without paradox: (i) a common past or common later retention correlates a and b without either constraining the other; (ii) a shared non-product state produces statistical correlation rather than dynamical constraint; and (iii) PO-P5 admit no pairwise superselec- tion constraint beyond the global Wheeler-DeWitt condition \\hat{C}|\\Omega\\rangle=0 Notice also that Lemma 6a is about what is possible across all admissible states (not merely in one special joint eigenstate), and applying it across dis- tinct observers uses P4's gluing of retention orders along shared overlap subalgebras \\mathcal{A}\_{OO^{\\prime}}\\subseteq\\mathcal{A}\_{O^{\\prime}} (where trivial overlap simply renders the disclosures incomparable).  
+
+# 6d. Primary Finite-Capacity Route: Joint Measurability and Projection Generation  
+
+Inside P1's finite-dimensional Type I setting, the cleanest bridge from Lemma 6a to operator commutativity re- quires no pointwise quantum fields and no Minkowski background. Two observables are jointly measurable when a single experimental procedure yields both marginals with no ordering between them. For sharp observ- ables (projection-valued measures), Lahti's classical equivalence theorem \[30\] establishes that six conditions coincide identically: two PVMs commute if and only if they are commensurable, coexistent, functionally coex- istent, possess a biobservable, or possess a joint observable (see also Summers \[31\]).  
+Proposition 6d (Derived conditional Primary Finite-Capacity Route). Let A(R) and \\mathcal{A}(R^{\\prime}) be fi- nite-dimensional Type I local algebras (P1) assigned to retention-incomparable regions R and R'. Assum- ing that the impossibility of mutual conditioning (Lemma 6a) implies joint measurability of all pairs of sharp observables (projections) in \\mathcal{A}(R) and \\mathcal{A}(R^{\\prime}) then:  
+\[A(R), \\mathcal{A}(R^{\\prime})\]=0.  
+Argument. By Lemma 6a, no sharp observable in \\mathcal{A}(R) can condition any sharp observable in \\mathcal{A}(R^{\\prime}), nor vice versa. Under the joint-measurability identification, every pair of projections P\\in\\mathcal{A}(R) and Q\\in \\mathcal{A}(R^{\\prime}) is jointly measurable; by Lahti's equivalence \[30\], \[P,Q\]=0. Because every finite-dimensional von Neumann algebra \\mathcal{A}\\cong\\oplus\_{k}M\_{n\_{k}}(\\mathbb{C}) is linearly generated by its projections (spectral theorem), com- mutativity on all projection pairs extends identically to the full algebras: \[ \\mathcal{A}(R) \\mathcal{H}(R^{\\prime})\]=0.  
+Elevating Route 6d to the primary finite-capacity derivation makes the exact vulnerability transparent: while joint measurability can hold without commutativity for unsharp POVMs, restricting to projection-valued meas- ures is completely exact here because P1's finite-dimensional Type I algebras are generated by their projections. The single point a referee should test is the operational identification of no mutual conditioning across all states with joint measurability of sharp observables.  
+7  
+  
+  
+<!-- Page 8 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+
+# 6b & 6c. Graded QFT Route via Soulas's Theorem  
+
+To obtain the graded relation (commutator for bosonic fields, anticommutator for fermionic fields) in a field- theoretic setting, we combine Lemma 6a with Soulas \[29\]. Soulas proves two related results: (i) in finite-dimen- sional quantum mechanics on a fixed bipartite split, no-signalling, its restriction to ideal projective measure- ments, and factorization of the evolution operator are mutually equivalent; and (ii) in relativistic quantum field theory for ideal pointwise measurements implemented in the projection-postulate sense, non-selective no-sig- nalling between spacelike-separated points implies graded microcausality, \[Ğ¤(x), \\Phi^{\\dagger}(y)\]\_{\\pm}=0 for spacelike \[29\]. Notice that P3's non-selective channel \\epsilon\_{\\Phi}^{c} at \\Phi=1 is an ideal projective LÃ¼ders channel matching Soulas's measurement idealization.  
+x-y  
+Proposition 6c (Derived conditional Graded QFT Route). Let the net A be indexed by causal re- gions of a distinguishing Lorentzian spacetime (01), let its local algebras be finite-dimensional (P1) and generated by smeared fields supported in their regions, and grant P4's order gluing plus transfer of Soulas's theorem \[29\] to the derived causal background. Then for spacelike-separated regions R and R':  
+\[A(R), \\mathcal{A}(R^{\\prime})\]\_{\\pm}=0  
+Counting hypotheses honestly: Proposition 6c is explicitly tagged Derived conditional because it depends on 01, smeared-field generation (not derived from P0-P5), P4 order gluing, and transferring Soulas's fixed-back- ground QFT proof onto a derived spacetime. Meanwhile, a famous continuum obstruction-that general local- algebra operations in Type III QFT defeat a no-signalling theorem even given microcausality \[36\] is avoided inside P1's finite-dimensional Type I setting, connecting directly to Step 7.  
+
+# 6e. Entanglement Preserved  
+
+Does Step 6 collapse spacelike-separated regions to unentangled product states? No. Commutativity is an oper- ator condition, never a state restriction. For finite-dimensional commuting factors \\mathcal{A}(R)\\subseteq\\mathcal{H}(R^{\\prime})^{\\prime}, the algebra they generate is their algebraic (or graded) tensor product, which admits every entangled state-including max- imally entangled Bell states. In continuum QFT the Reeh-Schlieder theorem \[34\] and Summers-Werner max- imal Bell violations \[35\] live entirely inside commuting local algebras. Retention forbids signalling across spacelike separation while leaving common-past Bell correlations completely untouched.  
+
+# 6f. What Step 6 Delivers  
+
+Taken together, Lemma 6a and Routes 6d/6c convert microcausality from an unexplained textbook axiom into a consequence of retention (P3) plus finite-dimensional Type I projection structure (P1). Even with its conditional bridges explicitly logged, it remains the single strongest structural result of the observer-first programme. No claim is made to derive spin-statistics here.  
+
+# 7\. Finite Capacity and the Horizon Problem  
+
+Postulate link: P1 alone. Status: Derived (within the finite-capacity Type I setting).  
+8  
+  
+  
+<!-- Page 9 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+The third breakdown of the view from nowhere is ultraviolet divergence of entanglement entropy at horizons. In continuum quantum field theory, local algebras of bounded regions are Type III\_{1} von Neumann factors admit- ting no finite trace and no normal density matrices \[32, 33\]. Chandrasekaran, Longo, Penington, and Witten (CLPW) resolved this for de Sitter horizons by adjoining an observer's clock via a crossed product with the modular automorphism group, converting the Type III\_{1} algebra into a Type II factor with finite renormalized en- tropy \[2\] (extended in \[1\], with a Type I approximation in \[3\]).  
+In the present framework, finite capacity (P1) dissolves the obstruction before it arises rather than taming it after the fact. Because P1 specifies \\mathcal{A}\_{O}\\cong\\oplus\_{k}M\_{n\_{k}}(\\mathbb{C}) with N\_{O}=dim\\mathcal{H}\_{O}\<\\infty, every local algebra is finite-di- mensional Type I by definition, carrying an ordinary finite matrix trace and finite von Neumann entropy from the start. The observer's clock (P2) and finite capacity (P1) thus do cleanly separated work.  
+Two strict boundaries keep this claim honest. First, this is a dissolution, not a derivation of CLPW's Type II\_{1}\\rightarrow Type II crossed-product theorem. Second, dissolution carries a continuum-limit price: in Physics from Within, numerical continuum-scaled matrix-trace audits have now been pushed up to K\_{max}=10(64,768D), showing smooth 1/K\_{max} convergence to c\_{EH}/k\_{W}=37.128\\pm0.303 (implied \\Lambda\_{PQG}\\approx3.11\\times10^{17}GeV), yet finite-trunca- tion convergence up to K\_{max}=10 is still not a rigorous analytic construction of continuum quantum field the- ory. Until an analytic continuum limit exists, Step 7 stands strictly as a theorem of the finite-capacity Type I the- ory.  
+
+# 8\. The Assertion (P5)  
+
+Postulate link: P5. Status: Asserted No derivation exists here or in the paper.  
+P5 asserts that what is undisclosed is bound by the global constraint \\hat{C}|\\Omega\\rangle=0 with collective constraint multi- plicity C\\ge1, such that conditional expectations of coarse-grained geometric observables concentrate onto clas- sical stationary-action trajectories at variance scaling as 1/C Applied to gravity, P5 asserts that unobserved cos- mic geometry occupies the classical saddle of Lovelock's field equations. Steps 3-5 fix the arena and the form of the equation; they do not force actual geometry to solve it. That dynamical step is met strictly by assertion.  
+Discharging P5 requires three distinct derivations not yet achieved: (1) a genuine concentration theorem deriv- ing 1/C variance suppression from P1's finite-capacity algebra and constraint structure; (2) an identification proving that the concentrating collective geometric observable matches the Lovelock variational functional of Step 5; and (3) a proof that 1/C-rather than another function of capacity-governs the semiclassical expansion (the paper's minisuperspace runs, Var(a)\\propto C^{-1.003} and Var(\\beta)\\propto C^{-0.977} remain illustrations rather than deriv- ations). Crucially, Steps 1-7 are structured so they do not depend on P5: the arena, the equation form, the local algebraic net, and microcausality stand independently of whether P5 holds.  
+
+# 9\. The Single Object - Two-Layer Resolution of Abelian Collapse  
+
+What the seven steps jointly describe is one two-layer mathematical object and stating both layers distinctly resolves a fatal algebraic trap that would otherwise collapse quantum noncommutativity.  
+9  
+  
+  
+<!-- Page 10 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+Why Naive Causal Isotony Collapses to Classicality (and How P3 Prevents It): Suppose one wrote naive causal isotony for the full observable algebras along the retention order: z\<x\\Rightarrow\\mathcal{A}\_{z}\\subseteq\\mathcal{A}\_{x}. Consider two spacelike-separated (incompar- able) disclosures x and y lying in the causal future of a common past disclosure z(z\<x and z\<y). Pick any two observ- ables A, B\\in\\mathcal{A}\_{z}. Naive causal isotony would place A\\in\\mathcal{A}\_{x} and B\\in\\mathcal{A}\_{y}, whereupon microcausality \[ \\mathcal{A}\_{x},\\mathcal{A}\_{y}\]\_{\\pm}=0 would immediately force \[A,B\]=0 (or \\{A,B\\}=0\\Rightarrow A^{2}=0) for every pair in A\_{z}-collapsing every past algebra into an abelian (purely classical) algebra and destroying quantum theory\!  
+The cure is already built into P3's distinction between the full local observable algebra A(R) and its commutat- ive classical record subalgebra M(R)\\subseteq\\mathcal{A}(R) (generated by records \\{R\_{i}\\} obeying \[R\_{i},R\_{j}\]\\approx0):  
+Layer 1 - The Local Quantum Net \\mathcal{A}(R) (Ordered by Region Inclusion): Indexed by causal regions R of the distinguishing Lorentzian spacetime (Steps 3-4), each region carries a finite-dimensional Type I von Neu- mann algebra \\mathcal{A}(R)\\cong\\oplus\_{k}M\_{n\_{k}}(\\mathbb{C}) acting on IX (P1). The quantum net satisfies standard AQFT region-inclu- sion isotony, R\_{1}\\subseteq R\_{2}\\Rightarrow\\mathcal{A}(R\_{1})\\subseteq\\mathcal{A}(R\_{2}) (not past-to-future inclusion), and obeys microcausality \[\\mathcal{A}(R), \\mathcal{A}(R^{\\prime})\]\_{\\pm}=0 whenever R and R' are spacelike-separated (Step 6). Full quantum noncommutativity survives in- tact at every locus.  
+Layer 2 The Retained Record Subalgebras M\_{x}\\subseteq\\mathcal{A}(R\_{x}) (Ordered by Causal Retention \<): What propagates forward along the directed causal retention order ( z\<x and z\<y is strictly the classical record subalgebra M\_{z}\\subseteq M\_{x} and M\_{z}\\subseteq M\_{y} Applying the diamond argument above now yields a consistency theorem rather than a contradiction: any subalgebra M\_{z} that can be redundantly retained in two spacelike-separated fu- ture disclosures x and y must satisfy \[ M\_{z},M\_{z}\]=0-it must be commutative (classical)\! Quantum no-cloning and the classicality of broadcast records emerge automatically from the compatibility of retention and micro- causality.  
+10  
+  
+  
+<!-- Page 11 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+Layer 2: Retention Order \< (Classical Records M)  
+u(M\_{u})  
+x(M\_{x})  
+incomparable \[M\_z, M\_z\] = 0 (broadcastable)  
+y(M\_{y})  
+induces causal metric  
+z(M\_{\\\_}z\\subseteq M\_{x},M\_{y})  
+Layer 1: Local Quantum Net A(R) (Region Inclusion)  
+Enclosing Region R\_tot: A(Rx), A(Ry), A(R\_z) CA(R\_tot)  
+\\mathcal{A}(R\_{x}) non-commutative MCA(R)  
+\[A(Rx), A(R)\]Â± = 0 spacelike (Step 6)  
+\\mathcal{A}(R\_{y})  
+non-commutative M, CA(R)  
+A(R\_{\\\_}z)  
+A(R\_z) A(Rx), A(R) (no abelian collapse)  
+order \< = metric read one way capacity = dim\_R read another microcausality = incompatible quantum algebras commute while only classical M\_z broadcasts  
+11  
+Figure 1 (Corrected Two-Layer Single Object): Left: The causal retention order \< propagates classical record subalgebras M\_{z} \\subseteq M\_{x^{\\prime}},M\_{y} forward from a common past z to spacelike-separated x and y; compatibility with microcausality forces broadcastable records M\_{z} to be abelian. Right: Full finite-dimensional Type I quantum observable algebras \\mathcal{A}(R) obey standard AQFT region- inclusion isotony (R\_{1}\\subseteq R\_{2}\\Rightarrow\\mathcal{A}(R\_{1})\\subseteq\\mathcal{A}(R\_{2})) rather than past-to-future inclusion, keeping \\mathcal{A}(R\_{z}) fully non-commutative while \[\\mathcal{A}(R\_{x}), \\mathcal{A}(R\_{y})\]\_{\\pm}=0 holds for spacelike-separated regions.  
+{l\_{P}}^{2}  
+Read together, the pair (order \<, capacity N) fixes the metric up to (Steps 3â€“4); the local quantum net \\mathcal{A}(R) supplies finite-dimensional Type I observables with finite entropy (Step 7) and derived microcausality (Step 6); and classical records M\_{x}\\subseteq\\mathcal{A}(R\_{x}) propagate along \< without triggering abelian collapse.  
+
+# 10\. What This Establishes, and What It Does Not  
+
+What the chain establishes (four structural results): (1) Given a four-dimensional Lorentzian metric, local conservation, and second-order equations, the gravitational field equation can only be Einstein's up to two measured constants (Step 5). (2) Given O1 and absolute continuity of capacity in D=4. the pair (retention or- der, capacity) determines the metric pointwise up to (Steps 3â€“4). (3) Within the finite-capacity Type I set-  
+{l\_{P}}^{2}  
+ting, the Type III\_{1} horizon divergence does not arise (Step 7) and non-commutative local algebras coexist cleanly with broadcastable classical records without abelian collapse (Section 9). (4) Retention generates no- signalling between incomparable disclosures unconditionally (Lemma 6a), which lifts to microcausality via fi- nite-dimensional projection generation (Route 6d) or graded QFT fields (Route 6c).  
+What the chain does not establish (seven open boundaries): (1) It does not derive that actual unobserved geometry solves Einstein's equations; that dynamical saddle concentration is P5, which remains Asserted. (2) It does not derive D=4 (open premise O2, entering Steps 4 and 5). (3) It does not derive G, A, or micro- {l\_{P}}^{2} scopically. (4) It does not construct an analytic continuum QFT limit; although numerical continuum scaling in Physics from Within has been verified up to K\_{max}=10(64,768D) an analytic continuum net remains open. (5) Route 6c does not independently prove the transfer of Soulas's fixed-background QFT theorem onto a derived spacetime (which is why Route 6d is elevated as the native finite-capacity route). (6) It does not derive spin-  
+  
+  
+<!-- Page 12 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+statistics, the complex field C, or the C^{\*} -algebraic structure while excluding all five countermodels. (7) It con- tains zero new Category (C) empirical predictions.  
+
+# 11\. The Two Open Premises  
+
+# 01: Why the Order Is Lorentzian Causal, Rather Than a Bare Succession  
+
+Step 3-and through it the geometric reading of Step 6-requires the retention order to be the causal order of a distinguishing Lorentzian spacetime rather than a bare linear succession. Two partial candidates exist within the postulates, neither yet a proof. First, P1 defines capacity on boundaries, and a boundary separates; whether the separation lattice of finite-capacity boundaries necessarily organizes into a Lorentzian cone structure is the sharpest open mathematical question of the chain. Second, P4's shared overlap condition (\\mathcal{A}\_{OO^{\\prime}}\\subseteq\\mathcal{A}\_{O^{\\prime}} non-trivial for overlapping standpoints) forces partial overlap rather than a single observer's total order-sup- plying incomparability, though not yet null cones. O1 therefore remains squarely open.  
+
+# 02: Why Four Dimensions  
+
+Four dimensions enters at both Step 4 (where codimension-2 area scaling \\Omega^{D-2} becomes \\Omega^{2}) and Step 5 (where Lovelock's theorem uniquely singles out the Einstein tensor plus \\Lambda g\_{\\mu\\nu}). Nothing in P0â€“P5 derives D=4. and the companion paper's choice of the minimal discrete-series doubleton of so(4,2) likewise presupposes 3+1 di- mensions. In this respect the framework sits in standard company alongside causal set theory, causal dynamical triangulations, loop quantum gravity, and compactified string theory-none of which derives D=4 from noth- ing-and claims no advantage over them on this point. Recording O2 as an empirical inheritance keeps the ledger exact.  
+
+# References  
+
+|   |
+| :-: |
+| \[1\] E. Witten, Gravity and the crossed product, JHEP 10 (2022) 008, arXiv:2112.12828.  |
+| \[2\] V. Chandrasekaran, R. Longo, G. Penington, and E. Witten, An algebra of observables for de Sitter space, JHEP 02 (2023) 082, arXiv:2206.10780.  |
+| \[3\] R. M. Soni, A Type I approximation of the crossed product, JHEP 01 (2024) 123, arXiv:2307.12481.  |
+| \[4\] T. Jacobson, Thermodynamics of spacetime: the Einstein equation of state, Phys. Rev. Lett. 75 (1995) 1260, gr-qc/9504004.  |
+| \[5\] \[ 6\] L. Chataignier, P. A. HÃ¶hn, M. Lock, and F. M. Mele, Relational dynamics with periodic clocks, New J. Phys. 28 (2026) 034504, arXiv:2409.06479. C. GaÃŸ and H. C. Steinacker, Induced gravity and one-loop effective action in the IKKT matrix model, Phys. Rev. D 113 (2026) 024050.  |
+|  |
+| \[7\] A. H. Chamseddine, A. Connes, and W. D. van Suijlekom, Inner fluctuations in noncommutative geometry without the first order condition, JHEP 11 (2013) 132, arXiv:1304.8050.  |
+| \[8\] K. van den Dungen, Krein spectral triples and the fermionic action, Math. Phys. Anal. Geom. 19 (2016) 4, arXiv:1505.01939.  |
+| \[9\] J. D. Bekenstein and V. F. Mukhanov, Spectroscopy of the quantum black hole, Phys. Lett. B 360 (1995) 7, gr-qc/9505012.  |
+| \[10\] V. Cardoso, E. Franzin, A. Maselli, P. Pani, and G. Raposo, Testing strong-field gravity with tidal Love numbers, Phys. Rev. D 95  |
+| (2017) 084014, arXiv:1701.01116.  |
+
+  
+\[11\] R. Wen, L. Hergt, N. Afshordi, and D. Scott, Testing the cosmological glitch with DESI DR2 and CMB, arXiv:2609.40176 (2026).  
+12  
+  
+  
+<!-- Page 13 of 13 -->  
+  
+FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)  
+\[12\] S. Balamurugan et al., Unified classification of observable spacetime fluctuations in laser interferometers, Nature Communica- tions (2026).  
+\[13\] S. M. Vermeulen et al. (GQUEST Collaboration), Photon-counting interferometry to detect geontropic space-time fluctuations with GQUEST, Phys. Rev. X 15 (2025) 011034.  
+\[14\] P. Zanardi, Virtual quantum subsystems, Phys. Rev. Lett. 87 (2001) 077901, arXiv:quant-ph/0103030.  
+\[15\] P. Zanardi, D. A. Lidar, and S. Lloyd, Quantum tensor product structures are observable-induced, Phys. Rev. Lett. 92 (2004) 060402, arXiv:quant-ph/0308043.  
+\[16\] S. M. Carroll and A. Singh, Quantum mereology: factorizing Hilbert space into subsystems with quasi-classical dynamics, Phys. Rev. A 103 (2021) 022213, arXiv:2005.12938.  
+\[17\] C. J. Isham, Canonical quantum gravity and the problem of time, in Integrable Systems, Quantum Groups, and Quantum Field Theories (Kluwer, Dordrecht, 1993), arXiv:gr-qc/9210011.  
+\[18\] G. C. Ghirardi, A. Rimini, and T. Weber, Unified dynamics for microscopic and macroscopic systems, Phys. Rev. D 34 (1986) 470.  
+\[19\] K. J. McQueen, Four tails problems for dynamical collapse theories, Stud. Hist. Phil. Mod. Phys. 49 (2015) 10.  
+\[20\] S. D. Bartlett, T. Rudolph, and R. W. Spekkens, Reference frames, superselection rules, and quantum information, Rev. Mod. Phys. 79 (2007) 555, arXiv:quant-ph/0610030.  
+\[21\] C. Rovelli, Relational quantum mechanics, Int. J. Theor. Phys. 35 (1996) 1637, arXiv:quant-ph/9609002.  
+\[22\] S. W. Hawking, A. R. King, and P. J. McCarthy, A new topology for curved space-time which incorporates the causal, differen- tial, and conformal structures, J. Math. Phys. 17 (1976) 174.  
+\[23\] D. B. Malament, The class of continuous timelike curves determines the topology of spacetime, J. Math. Phys. 18 (1977) 1399. \[24\] D. Lovelock, The uniqueness of the Einstein field equations in a four-dimensional space, Arch. Rational Mech. Anal. 33 (1969) 54.  
+\[25\] D. Lovelock, The Einstein tensor and its generalizations, J. Math. Phys. 12 (1971) 498.  
+\[26\] D. Lovelock, The four-dimensionality of space and the Einstein tensor, J. Math. Phys. 13 (1972) 874.  
+\[27\] P. Touboul et al. (MICROSCOPE Collaboration), MICROSCOPE mission: first results of a space test of the equivalence prin- ciple, Phys. Rev. Lett. 119 (2017) 231101, arXiv:1712.01176.  
+\[28\] C. M. Will, The confrontation between general relativity and experiment, Living Rev. Relativity 17 (2014) 4, arXiv:1403.7377.  
+\[29\] A. Soulas, A proof that no-signalling implies microcausality in quantum field theory, Found. Phys. 55 (2025) 22, arXiv: 2309.07715.  
+\[30\] P. Lahti, Coexistence and joint measurability in quantum mechanics, Int. J. Theor. Phys. 42 (2003) 893.  
+\[31\] S. J. Summers, On the independence of local algebras in quantum field theory, Rev. Math. Phys. 2 (1990) 201.  
+\[32\] R. Haag, Local Quantum Physics: Fields, Particles, Algebras, 2nd ed. (Springer, Berlin, 1996).  
+\[33\] J. Yngvason, The role of type III factors in quantum field theory, Rep. Math. Phys. 55 (2005) 135.  
+\[34\] H. Reeh and S. Schlieder, Bemerkungen zur UnitÃ¤rÃ¤quivalenz von lorentzinvarianten Feldern, Nuovo Cimento 22 (1961) 1051.  
+\[35\] S. J. Summers and R. Werner, Maximal violation of Bell's inequalities is generic in quantum field theory, Comm. Math. Phys. 110 (1987) 247.  
+\[36\] M. RÃ©dei and G. Valente, How local are local operations in local quantum field theory?, Stud. Hist. Phil. Sci. B 41 (2010) 346. \[37\] P. R. Halmos, Measure Theory (Van Nostrand, New York, 1950), Graduate Texts in Mathematics 18.  
+\[38\] R. F. Streater and A. S. Wightman, PCT, Spin and Statistics, and All That (Benjamin, New York, 1964; Princeton University Press, 2000).  
+13  êãæ:ßæÿ ú"ò
+PjJ
+F@From Disclosure to Quantum Gravity: A Derivation in Seven Steps
+ú2ú1
+jdRevised Edition (Rev. 2 - Abelian-Collapse Resolution, Split Step-6 Accounting, and Continuum Sync)
+ú3
+Chandan Rai
+ú4
+December 2026
+ú5
+j
+	ABSTRACT
+ú7ú6
+·
+°
+This document assembles the programme into one chain: seven steps and a single assertion. Steps 1 to 5 are the content of Sections 2 and 3 of the companion paper Physics from Within, compressed to what the argument needs. Step 6 derives microcausality from retention: Lemma 6a derives no-signalling between retention-incomparable disclosures directly from P3; Route 6d elevates finite-dimensional projection commutativity (Lahti) as the primary finite-capacity derivation native to P1; and Route 6c composes Lemma 6a with Soulas's pointwise quantum field theory theorem conditional on smeared-field generation and background transfer. Step 7 dissolves, rather than tames, the Type III_{1} obstruction to horizon entropy within the finite-capacity Type I setting. The assertion is P5, labelled plainly as an assertion. Three closing sections state the single two-layer object the chain describes separating the commutative retained-record subalgebras M_{x} propagating along the causal order from the non-commutative local observable algebras \mathcal{A}(R) ordered by region inclusion, thereby eliminating abelian collapse while exposing a no-cloning / broadcast consistency law-what the chain establishes, and the two premises it leaves open (01 and O2). The document contains no new Category (C) result and no new prediction.
+ú8
+j
+Conventions
+ú10ú9
+óëThe paper means Physics from Within: Observer-First Postulates, a Finite-Capacity Spectral Realisation, and Testable Consequences (December 2026). Its postulate labels PO to P5, its notation, and its vocabulary are used here unchanged and unrenumbered. Its equation numbers (1) to (7) are unaffected by this document, which in- troduces no numbered display. Reference numbers continue the paper's list: entries [1] to [28] are as they stand there, and [29] to [38] are new to this document.
+ú11
+Derived conditional
+ú12
+€øThe status vocabulary is fixed: Derived Prior art applied Asserted and Open. De- rived means the result follows from the postulates and stated prior art with no further input. Derived condition- al means it follows given a named hypothesis that the postulates do not supply. Prior art applied means the mathematics is older than the framework and independent of it, and the framework's contribution is identifying its input. Asserted means the framework states it without deriving it. Open means the framework neither de- rives it nor asserts it, and records that it does not. No claim in this document is tagged Category (C) in the pa- per's sense; nothing here is a prediction, and nothing here should be entered in the (C) ledger of Section 8 of the paper.
+ú13ú14óî"æ
+3,FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)
+ú16
+(j!
+The Chain at a Glance
+ú18ú17
+†Two tables summarize the full ledger. Table 1 states the seven steps (with Step 6 explicitly split between its un- conditional lemma and its two conditional routes) and the single assertion. Table 2 states the two open premises the chain uses without supplying.
+ú19
+×"Ï
+ÂRº
+
+
+	# ú21
+
+	1 ú22
+
+	2 ú23
+
+	3 ú24
+
+	4 ú25
+
+	5 ú26
+
+6a 6d ú27
+
+ 
+
+
+6c ú28
+
+	7 ú29
+
+	A ú30
+ 
+…
+
+Input ú31
+C
+A:Third-person description; a tensor product structure on H ú32
+<
+:3Succession given in disclosure; re- tention M (P3) ú33
+Q
+OHa<b is the causal order of a dis- tinguishing Lorentzian spacetime (01) ú34
+
+xP1 capacity, multiplicative for in- dependent observers; absolute continuity; calibration A=4{l_{P}}^{2} In N; D=4 (02) ú35
+\
+ZSLorentzian metric, D=4 (O2), \nabla_{\mu}T^{\mu\nu}=0 second-order field equations ú36
+´
+±©Retention order (Step 2); condi- tioning requires a retained record Lemma 6a, P1 finite-dimensional Type I projection generation, Lahti [30], joint-measurability bridge ú37
+
+ 
+©
+¦Lemma 6a, spacelike separation (01), smeared-field generation, P4 order gluing, Soulas [29] P1 finite capacity; continuum QFT local algebras are Type III_{1} ú38
+
+ 
+J
+HAP5: concentration of collective geometric observables at large C ú39
+ 
+†	
+
+Result ú40
+
+Š‚No decomposition is available from within; quantum mechanics and general relativity miss the same sub- system-decomposition input ú41
+X
+VOA directed relation a<b; a partial order after quo- tient by mutual disclosure ú42
+U
+SLg determined up to \Omega^{2}; a causal isomorphism is a conformal isometry ú43
+˜
+•\Omega^{D-2}=4{l_{p}}^{2}\rho in general D, reducing to \Omega^{2}=4{l_{P}}^{2}\rho in D=4, with p a capacity density against geometric area ú44
+P
+NGG_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi G~T_{\mu\nu}, with G and A measured ú45
+Ò
+ÏÇNo conditioning and no signalling between retention- incomparable disclosures Primary finite-capacity route: [A(R), A(R')] = 0 for incomparable (spacelike) regions R, R' without pointwise QFT fields ú46
+
+ 
+k
+ibGraded QFT route: [A(R), \mathcal{A}(R^{\prime})]_{\pm}=0 for space- like-separated regions R, R' ú47
+™
+–Type III_{1} obstruction does not arise in the finite-capa- city Type I setting; finite trace and finite entropy are available from the start ú48
+]
+[TUndisclosed geometry occupies the stationary-action saddle; variance scaling as 1/C ú49
+ 
+“
+
+Status ú50
+
+Prior art applied ú51
+
+Derived ú52
+
+Prior art applied ú53
+
+Derived conditional ú54
+
+Derived conditional ú55
+%
+#Derived Derived conditional ú56
+
+ 
+
+Derived conditional ú57
+
+Derived ú58
+
+	Asserted ú59
+ ú60
+
+ú61ú20
+ ˜Table 1: The seven steps (with Step 6 cleanly partitioned into 6a, primary finite-capacity route 6d, and graded QFT route 6c) and the single assertion.
+ú62
+ë"ã
+ÖRÎ
+*
+
+Premise ú64
+
+
+01 ú65
+
+ 
+ 
+’
+
+Content ú66
+t
+rkThe disclosure order is the causal order of a distinguishing Lorentzi- an spacetime, not a bare succession ú67
+
+ 
+ 
+^
+
+Used in ú68
+5
+3,Steps 3 and 6 (6c, and geometric reading of ú69
+
+6d) ú70
+ 
++
+
+Status ú71
+
+Open ú72
+
+ 
+ ú73
+
+ú74ú63
+	2
+ú75ú76¡œ"“
+3,FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)
+ú78
+æ"Ş
+ÑRÉ
+&
+
+Premise ú80
+
+
+02 ú81
+ 
+C
+
+Content ú82
+)
+' D=4 (four spacetime dimensions) ú83
+ 
+1
+
+Used in ú84
+
+Steps 4 and 5 ú85
+ 
+'
+
+Status ú86
+
+Open ú87
+ ú88
+
+ú89ú79
+d]Table 2: The two premises the chain uses without supplying. Both are examined in Section 11.
+ú90
+!j
+1. Non-Closure
+ú92ú91
+TMPostulate link: P0, P1, P3. Status: Prior art applied Established elsewhere.
+ú93
+ÔÌThe first step is not a result of this framework and does not need to be. It states the target. Call a description closed when every quantity its own predictive rules require is either specified in the description or definable from it without further input. Quantum mechanics, as a third-person description, specifies a density operator p on a Hilbert space H. General relativity specifies a manifold with metric and field content, (M, g, Ïˆ), modulo diffeomorphism. Both are candidates for a final description precisely because neither refers to any disclosure of the world. The claim of this step is that neither is closed, and that the input both are missing is the same in kind: a decomposition into subsystems.
+ú94
+©¡The argument is the factorization lemma, which is prior art and is summarised here rather than re-derived [14, 15]. A tensor product structure on H is an ordered family (n_{1},...,n_{k}) with \prod_{i}n_{i}=dim~dl together with an iso- morphism \mathbb{H}\rightarrow\otimes_{i}\mathbb{C}^{n_{i}} Three facts follow. If dim H = N is prime the set of such structures is empty; if N is composite the unitary group u(xl) acts transitively on those carrying a fixed factorization, so the inequivalent structures of that factorization form U(N)/\prod_{i}U(n_{i}), which for N\ge4 has more than one element. For every state p and every such structure, p is a state on \otimes_{i}\otimes B(\mathbb{C}^{n_{i}}) under the induced isomorphism, and no functional of p alone distinguishes one structure from another. Every subsystem-relative quantity-the entanglement entropy S(\rho_{A}) of a factor, the occupation of a mode, whether a region is entangled with its complement is therefore a function on pairs (state, structure) and not on the state alone [14, 15, 16].
+ú95
+ùñThe smallest instance is worth keeping in view. On \mathbb{C}^{2}\otimes\mathbb{C}^{2} the Bell state has S(\rho_{A})=1; let V be a unitary car- rying it to 100) and compose the standard structure with V; in the composed structure the same vector is a product state with S=0 The state has not changed and the algebra B(H) has not changed. Only the decompos- ition has.
+ú96
+ ˜Three consequences follow, in increasing order of what they cost. First, particle, field, mode, and region are not properties of a state; each is a property of the pair (state, observable algebra). In algebraic quantum field theory the assignment of a region R to a subalgebra \mathcal{A}(R) is part of the theory's data, fixed when the net is specified; the state does not select the net. A third-person description must therefore be supplemented by a decomposition input it cannot supply from within. Second, the measurement problem is a decomposition problem: decoherence and einselection are defined relative to a split \mathfrak{H=H}_{s}\otimes\mathfrak{H}_{E} and the same holds for P3, where the channel \epsilon_{\Phi} acts relative to a fixed orthogonal family \{\Pi_{i}\}. Third, the problem of time has the same shape [17]: in a gen- erally covariant theory the Wheeler-DeWitt constraint \hat{C}|\Omega\rangle=0 carries no external t, and identifying a clock subsystem is an extra decomposition input that P2 supplies from the observer.
+ú97
+æŞOn P0, what third-person physics calls the world is the invariant structure shared across overlapping stand- points, and the overlap is where that invariance is defined. A description that names no standpoint has no over-
+ú98
+	3
+ú99ú100 ›"’
+4,FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)
+ú102
+áØlap on which to be invariant. Non-closure is the necessary condition for the programme; it is not yet the pro- gramme. The remaining steps test what supplying the decomposition input at the level of disclosure buys.
+ú103
+j
+	2. Order
+ú105ú104
+E=Postulate link: P2, P3. Status: Derived Nothing is imported.
+ú106
+ÉÀDisclosure is successive and it is retained. Both halves of that sentence are already in the framework, and to- gether they yield a directed relation on disclosures without any further input.
+ú107
+ıôSuccession is given in the phenomenology: appearances succeed one another, and the succession is itself dis- closed rather than sitting inside an unappearing container, which is why P2 can deny access to an external clock without stipulating it. Retention is already in the framework as M, the memory record fixed by P3's selective update \omega_{i}(X)=\omega(\Pi_{i}X\Pi_{i})/\omega(\Pi_{i}). The attunement aperture I is a different object and must not be conflated with M: Î“ is the accessibility filter specifying which distinctions reach the observer at all, whereas M is the record of what has already reached it. The order constructed below is generated by M and not by Î“; an aperture filter can widen or narrow without ordering anything. Even on the modest reading that P3's M is a record of what has already been disclosed, a record is by construction of something earlier.
+ú108
+¹°Write a<b for: a is disclosed before b in a chain of disclosures retained by one observer. The relation is a pre- order: it is reflexive in the weak sense that any disclosure is retained alongside itself, and transitive because re- tention composes (if b retains a, and c retains b, then a chain retaining c retains a through b). Antisymmetry is not automatic, because two disclosures could each appear in the other's chain-the same content reached by two routes so the honest move is to quotient by mutual retention equivalence and work on the resulting partial or- der. Nothing below depends on the representative chosen, and the quotient is what the word order refers to from here on.
+ú109
+ÒÉWhy retention is load-bearing rather than decorative: a bare succession gives only a ranking-an index saying which appearance came first-which carries no commitment about whether the earlier one remains available when the later one occurs. Retention removes that freedom. Because the earlier disclosure is held in M when the later one occurs, the later one can be conditioned on the earlier one: a<b means a is available to b. Everything Step 6 uses is contained in that directedness. Equally important is what the order is not yet: a partial order of re- tention is not yet a Lorentzian causal order with light cones. Passing from retention order to conformal geo- metry is Step 3, and it costs open premise 01.
+ú110
+4j,
+( 3. Order to Conformal Structure
+ú112ú111
+rjj
+f^Postulate link: P2, P3 through the order; P1 enters only at Step 4. Status: Prior art applied
+ú114ú113
+¤›If the order is the causal order of a distinguishing Lorentzian spacetime, then the metric is determined up to one positive conformal factor. This is established prior art, and the framework's contribution is solely the identifica- tion of the order that the theorem takes as input.
+ú115
+ÕÌHawking, King, and McCarthy showed that the path topology induced by a spacetime's causal structure encodes its topological, differential, and conformal structure [22]. Malament proved that the class of continuous timelike curves determines spacetime topology, yielding the corollary that every causal isomorphism between past- and
+ú116
+
+4
+ú117ú118‰"€
+4,FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)
+ú120
+»²future-distinguishing spacetimes is a conformal isometry [23]. Equivalently, on such a spacetime the metric is fixed by the causal order up to one positive function of position:
+ú121
+80g_{\mu\nu}(x)=\Omega^{2}(x)\hat{g}_{\mu\nu}(x),
+ú122
+RJwith Ä a chosen representative of the conformal class and \Omega>0 free.
+ú123
+Ÿ–Two caveats must remain explicit. First, the theorem is a uniqueness statement, not an existence statement: it does not construct a smooth manifold from an abstract partial order. Passing from a retention partial order to a distinguishing Lorentzian manifold is open premise 01, which P0-P5 do not supply. Second, the hypothesis re- quires a distinguishing partial order with incomparable elements, not the total order of a single observer's solit- ary chain. Read cleanly, Step 3 converts a premise into a theorem and charges 01 openly to Table 2: a conform- al class fixes ratios of lengths everywhere, leaving only a single positive scale function \Omega(x).
+ú124
+8j0
+,$4. Capacity to the Conformal Factor
+ú126ú125
+™Postulate link: P1 (first use of capacity), P4 (overlap caveat). Status: Derived conditional Conditional on absolute con- tinuity and D=4 (02).
+ú127
+åÜStep 3 leaves the positive scale factor \Omega(x) undetermined: a conformal class fixes ratios of lengths, not absolute scale. P1 supplies the unit as a count. P1 assigns each admissible boundary \partial R a finite capacity N_{\partial R} and defines the dimensionless relational area \tilde{A}(\partial R)=ln~N_{\partial R}. Capacities multiply for independent observers, N_{O_{1}O_{2}}=N_{O_{1}} N_{O_{2}} so their logarithms add. This additivity applies strictly to independently disclosed boundary parts; for overlapping standpoints, P4's shared overlap subalgebra \mathcal{A}_{OO^{\prime}}\subseteq\mathcal{A}_{O}\cap\mathcal{A}_{O^{\prime}} governs the relation, and multi- plicativity is asserted only for independent ones.
+ú128
+øïGrant additivity on a o-algebra of boundaries, and the argument is short. An additive, non-negative set function on boundaries is a measure. If that measure is absolutely continuous with respect to the codimension-2 geomet- ric area element d\hat{A} induced by the representative metric Ä, the Radon-Nikodym theorem [37] supplies a non- negative capacity density p:
+ú129
+<4ln~N_{\partial R}=\int_{\partial R}\rho(x)d\hat{A}.
+ú130
+êáP1's infrared calibration identifies physical boundary area as A=4{l_{P}}^{2} In N, giving dA=4{l_{P}}^{2}\rho(x)d\hat{A} . Now check the dimensional scaling carefully: under a Weyl rescaling g_{\mu\nu}=\Omega^{2}\hat{g}_{\mu\nu} in D spacetime dimensions, a codimension-2 surface area element scales as dA=\Omega^{D-2}d\hat{A}. Equating the two gives:
+ú131
+og\Omega^{D-2}(x)=4{l_{P}}^{2}\rho(x)\Rightarrow\Omega^{2}(x)=4{l_{P}}^{2}\rho(x) (for D=4, premise O2).
+ú132
+ƒúThus open premise O2 (D=4) enters explicitly here as well as in Step 5 (recorded in Table 2). Physically, \rho(x) is the density of distinctions admitted by the aperture per unit reference area; where p varies, the local metric scale varies with it.
+ú133
+òéFour honest limitations govern this step. First, if the class of finite-capacity boundaries fails to form a o-algebra, Radon-Nikodym cannot apply. Second, In N could fail to be absolutely continuous with respect to d\hat{A} (for in-
+ú134
+
+5
+ú135ú136ü÷"î
+4,FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)
+ú138
+÷îstance, concentrating finite capacity on a set of measure zero). Third, multiplicativity covers independent de- compositions and leaves overlapping parts to P4. Fourth, nothing in P1 guarantees that the Radon-Nikodym density \rho(x) is smooth; where p is rough, \Omega^{2} inherits that roughness, whereas Steps 5 and 6 assume smoothness. Finally, {l_{P}}^{2} is an infrared calibration constant rather than a microscopic derivation, having the same measured status as G in general relativity.
+ú139
+ j
+5. Lovelock
+ú141ú140
+ŠPostulate link: P1 through the arena only. Status: Derived conditional Conditional on D=4 (O2) and second-order field equations.
+ú142
+†ıSteps 3 and 4 deliver a Lorentzian metric on a four-dimensional manifold, but not its field equation. In four di- mensions, Lovelock's theorem proves that the only symmetric, divergence-free rank-two tensor concomitant of the metric and its first two derivatives is a linear combination of the Einstein tensor and the metric itself [24, 26]; equivalently, the only second-order Euler-Lagrange equations built from g_{\mu\nu} and its first two derivatives are Einstein's equations with a cosmological term. Local stress-energy conservation \triangledown_{\mu}T^{\mu\nu}=0 then fixes the form of the equation up to two measured constants:
+ú143
+GÎ¼Î½ + Î›9 Î¼Î½
+ú144
+	= 8Ï€G T
+ú145
+Î¼Î½
+ú146
+²©Counted honestly, Step 5 uses two hypotheses that PO-P5 do not derive: four spacetime dimensions (O2, since in D>4 higher Lovelock tensors survive [25]) and restriction to second-order field equations (which excludes fourth-order curvature-squared dynamics). Neither G nor A is derived here. The framework's contribution is solely that Steps 3-4 deliver the exact smooth Lorentzian arena to which Lovelock's theorem applies.
+ú147
+3j+
+'6. Retention to Microcausality
+ú149ú148
+½´Postulate link: P1 (algebraic setting), P2 & P3 (retention order), P4 (standpoint gluing). Status: 6a: Derived 6d & 6c: Derived conditional (see explicit hypothesis ledger below).
+ú150
+à×Microcausality-the statement that the observable algebras of spacelike-separated regions commute-is nor- mally an axiom of algebraic quantum field theory [32] or a condition on Wightman fields [38]. Step 6 shows that microcausality can be obtained as a consequence of retention. Because the step carries the heaviest structur- al weight in the document, its status is split cleanly: Lemma 6a is unconditionally Derived from P3; the finite- dimensional projection-commutativity route (6d) is elevated as the primary finite-capacity derivation native to P1; and the pointwise QFT route via Soulas's theorem (6c) supplies the graded bosonic/fermionic extension conditional on smeared-field generation and background transfer. Spacelike separation is defined once the re- tention order is identified with a Lorentzian causal order via Step 3 (inheriting 01).
+ú151
+YjQ
+ME6a. Retention Implies No-Signalling Between Incomparable Disclosures
+ú153ú152
+ÒÉA disclosure a carries a finite-dimensional algebra \mathcal{A}_{a} of observables acting on H together with an assigned state. Say that a conditions b when the expectation of some observable in A_{b} depends on which record of a is held; say that a signals to b when varying what is disclosed at a can vary the statistics at b.
+ú154
+
+6
+ú155ú156ÓÎ"Å
+4,FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)
+ú158
+”Lemma 6a (Derived). Let a and b be disclosures such that neither a<b nor b<a. Then no conditioning of b on a is possible, and a cannot signal to b.
+ú159
+®¥Argument. Conditioning b on a requires holding a record of a at the disclosure of b. Holding a record of a at b is retention of a by b, which by Step 2 means a<b contradicting incomparability. If the depend- ence runs through intermediate disclosures a<c_{1}<...<b , transitivity of retention again gives a<b. Hence no conditioning of b on a is possible, and since signalling requires conditioning, a cannot signal to b.
+ú160
+ŠThis short argument relies on one explicit scope commitment: conditioning is the only mechanism by which one disclosure constrains another. Three alternative relations are excluded without paradox: (i) a common past or common later retention correlates a and b without either constraining the other; (ii) a shared non-product state produces statistical correlation rather than dynamical constraint; and (iii) PO-P5 admit no pairwise superselec- tion constraint beyond the global Wheeler-DeWitt condition \hat{C}|\Omega\rangle=0 Notice also that Lemma 6a is about what is possible across all admissible states (not merely in one special joint eigenstate), and applying it across dis- tinct observers uses P4's gluing of retention orders along shared overlap subalgebras \mathcal{A}_{OO^{\prime}}\subseteq\mathcal{A}_{O^{\prime}} (where trivial overlap simply renders the disclosures incomparable).
+ú161
+ej]
+YQ6d. Primary Finite-Capacity Route: Joint Measurability and Projection Generation
+ú163ú162
+şõInside P1's finite-dimensional Type I setting, the cleanest bridge from Lemma 6a to operator commutativity re- quires no pointwise quantum fields and no Minkowski background. Two observables are jointly measurable when a single experimental procedure yields both marginals with no ordering between them. For sharp observ- ables (projection-valued measures), Lahti's classical equivalence theorem [30] establishes that six conditions coincide identically: two PVMs commute if and only if they are commensurable, coexistent, functionally coex- istent, possess a biobservable, or possess a joint observable (see also Summers [31]).
+ú164
+•Proposition 6d (Derived conditional Primary Finite-Capacity Route). Let A(R) and \mathcal{A}(R^{\prime}) be fi- nite-dimensional Type I local algebras (P1) assigned to retention-incomparable regions R and R'. Assum- ing that the impossibility of mutual conditioning (Lemma 6a) implies joint measurability of all pairs of sharp observables (projections) in \mathcal{A}(R) and \mathcal{A}(R^{\prime}) then:
+ú165
++#[A(R), \mathcal{A}(R^{\prime})]=0.
+ú166
+ïæArgument. By Lemma 6a, no sharp observable in \mathcal{A}(R) can condition any sharp observable in \mathcal{A}(R^{\prime}), nor vice versa. Under the joint-measurability identification, every pair of projections P\in\mathcal{A}(R) and Q\in \mathcal{A}(R^{\prime}) is jointly measurable; by Lahti's equivalence [30], [P,Q]=0. Because every finite-dimensional von Neumann algebra \mathcal{A}\cong\oplus_{k}M_{n_{k}}(\mathbb{C}) is linearly generated by its projections (spectral theorem), com- mutativity on all projection pairs extends identically to the full algebras: [ \mathcal{A}(R) \mathcal{H}(R^{\prime})]=0.
+ú167
+úñElevating Route 6d to the primary finite-capacity derivation makes the exact vulnerability transparent: while joint measurability can hold without commutativity for unsharp POVMs, restricting to projection-valued meas- ures is completely exact here because P1's finite-dimensional Type I algebras are generated by their projections. The single point a referee should test is the operational identification of no mutual conditioning across all states with joint measurability of sharp observables.
+ú168
+
+7
+ú169ú170Œ‡"ş
+4,FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)
+ú172
+Cj;
+7/6b & 6c. Graded QFT Route via Soulas's Theorem
+ú174ú173
+ÓÊTo obtain the graded relation (commutator for bosonic fields, anticommutator for fermionic fields) in a field- theoretic setting, we combine Lemma 6a with Soulas [29]. Soulas proves two related results: (i) in finite-dimen- sional quantum mechanics on a fixed bipartite split, no-signalling, its restriction to ideal projective measure- ments, and factorization of the evolution operator are mutually equivalent; and (ii) in relativistic quantum field theory for ideal pointwise measurements implemented in the projection-postulate sense, non-selective no-sig- nalling between spacelike-separated points implies graded microcausality, [Ğ¤(x), \Phi^{\dagger}(y)]_{\pm}=0 for spacelike [29]. Notice that P3's non-selective channel \epsilon_{\Phi}^{c} at \Phi=1 is an ideal projective LÃ¼ders channel matching Soulas's measurement idealization.
+ú175
+x-y
+ú176
+•Proposition 6c (Derived conditional Graded QFT Route). Let the net A be indexed by causal re- gions of a distinguishing Lorentzian spacetime (01), let its local algebras be finite-dimensional (P1) and generated by smeared fields supported in their regions, and grant P4's order gluing plus transfer of Soulas's theorem [29] to the derived causal background. Then for spacelike-separated regions R and R':
+ú177
+0([A(R), \mathcal{A}(R^{\prime})]_{\pm}=0
+ú178
+†ıCounting hypotheses honestly: Proposition 6c is explicitly tagged Derived conditional because it depends on 01, smeared-field generation (not derived from P0-P5), P4 order gluing, and transferring Soulas's fixed-back- ground QFT proof onto a derived spacetime. Meanwhile, a famous continuum obstruction-that general local- algebra operations in Type III QFT defeat a no-signalling theorem even given microcausality [36] is avoided inside P1's finite-dimensional Type I setting, connecting directly to Step 7.
+ú179
+/j'
+#6e. Entanglement Preserved
+ú181ú180
+ª¡Does Step 6 collapse spacelike-separated regions to unentangled product states? No. Commutativity is an oper- ator condition, never a state restriction. For finite-dimensional commuting factors \mathcal{A}(R)\subseteq\mathcal{H}(R^{\prime})^{\prime}, the algebra they generate is their algebraic (or graded) tensor product, which admits every entangled state-including max- imally entangled Bell states. In continuum QFT the Reeh-Schlieder theorem [34] and Summers-Werner max- imal Bell violations [35] live entirely inside commuting local algebras. Retention forbids signalling across spacelike separation while leaving common-past Bell correlations completely untouched.
+ú182
+-j%
+!6f. What Step 6 Delivers
+ú184ú183
+…üTaken together, Lemma 6a and Routes 6d/6c convert microcausality from an unexplained textbook axiom into a consequence of retention (P3) plus finite-dimensional Type I projection structure (P1). Even with its conditional bridges explicitly logged, it remains the single strongest structural result of the observer-first programme. No claim is made to derive spin-statistics here.
+ú185
+?j7
+3+7. Finite Capacity and the Horizon Problem
+ú187ú186
+_WPostulate link: P1 alone. Status: Derived (within the finite-capacity Type I setting).
+ú188
+
+8
+ú189ú190ü"ó
+4,FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)
+ú192
+ñèThe third breakdown of the view from nowhere is ultraviolet divergence of entanglement entropy at horizons. In continuum quantum field theory, local algebras of bounded regions are Type III_{1} von Neumann factors admit- ting no finite trace and no normal density matrices [32, 33]. Chandrasekaran, Longo, Penington, and Witten (CLPW) resolved this for de Sitter horizons by adjoining an observer's clock via a crossed product with the modular automorphism group, converting the Type III_{1} algebra into a Type II factor with finite renormalized en- tropy [2] (extended in [1], with a Type I approximation in [3]).
+ú193
+åÜIn the present framework, finite capacity (P1) dissolves the obstruction before it arises rather than taming it after the fact. Because P1 specifies \mathcal{A}_{O}\cong\oplus_{k}M_{n_{k}}(\mathbb{C}) with N_{O}=dim\mathcal{H}_{O}<\infty, every local algebra is finite-di- mensional Type I by definition, carrying an ordinary finite matrix trace and finite von Neumann entropy from the start. The observer's clock (P2) and finite capacity (P1) thus do cleanly separated work.
+ú194
+ÊÁTwo strict boundaries keep this claim honest. First, this is a dissolution, not a derivation of CLPW's Type II_{1}\rightarrow Type II crossed-product theorem. Second, dissolution carries a continuum-limit price: in Physics from Within, numerical continuum-scaled matrix-trace audits have now been pushed up to K_{max}=10(64,768D), showing smooth 1/K_{max} convergence to c_{EH}/k_{W}=37.128\pm0.303 (implied \Lambda_{PQG}\approx3.11\times10^{17}GeV), yet finite-trunca- tion convergence up to K_{max}=10 is still not a rigorous analytic construction of continuum quantum field the- ory. Until an analytic continuum limit exists, Step 7 stands strictly as a theorem of the finite-capacity Type I the- ory.
+ú195
+*j"
+8. The Assertion (P5)
+ú197ú196
+XPPostulate link: P5. Status: Asserted No derivation exists here or in the paper.
+ú198
+ÏÆP5 asserts that what is undisclosed is bound by the global constraint \hat{C}|\Omega\rangle=0 with collective constraint multi- plicity C\ge1, such that conditional expectations of coarse-grained geometric observables concentrate onto clas- sical stationary-action trajectories at variance scaling as 1/C Applied to gravity, P5 asserts that unobserved cos- mic geometry occupies the classical saddle of Lovelock's field equations. Steps 3-5 fix the arena and the form of the equation; they do not force actual geometry to solve it. That dynamical step is met strictly by assertion.
+ú199
+…üDischarging P5 requires three distinct derivations not yet achieved: (1) a genuine concentration theorem deriv- ing 1/C variance suppression from P1's finite-capacity algebra and constraint structure; (2) an identification proving that the concentrating collective geometric observable matches the Lovelock variational functional of Step 5; and (3) a proof that 1/C-rather than another function of capacity-governs the semiclassical expansion (the paper's minisuperspace runs, Var(a)\propto C^{-1.003} and Var(\beta)\propto C^{-0.977} remain illustrations rather than deriv- ations). Crucially, Steps 1-7 are structured so they do not depend on P5: the arena, the equation form, the local algebraic net, and microcausality stand independently of whether P5 holds.
+ú200
+TjL
+H@9. The Single Object - Two-Layer Resolution of Abelian Collapse
+ú202ú201
+ÏÆWhat the seven steps jointly describe is one two-layer mathematical object and stating both layers distinctly resolves a fatal algebraic trap that would otherwise collapse quantum noncommutativity.
+ú203
+
+9
+ú204ú205¹	´"«
+4,FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)
+ú207
+„ûWhy Naive Causal Isotony Collapses to Classicality (and How P3 Prevents It): Suppose one wrote naive causal isotony for the full observable algebras along the retention order: z<x\Rightarrow\mathcal{A}_{z}\subseteq\mathcal{A}_{x}. Consider two spacelike-separated (incompar- able) disclosures x and y lying in the causal future of a common past disclosure z(z<x and z<y). Pick any two observ- ables A, B\in\mathcal{A}_{z}. Naive causal isotony would place A\in\mathcal{A}_{x} and B\in\mathcal{A}_{y}, whereupon microcausality [ \mathcal{A}_{x},\mathcal{A}_{y}]_{\pm}=0 would immediately force [A,B]=0 (or \{A,B\}=0\Rightarrow A^{2}=0) for every pair in A_{z}-collapsing every past algebra into an abelian (purely classical) algebra and destroying quantum theory!
+ú208
+öíThe cure is already built into P3's distinction between the full local observable algebra A(R) and its commutat- ive classical record subalgebra M(R)\subseteq\mathcal{A}(R) (generated by records \{R_{i}\} obeying [R_{i},R_{j}]\approx0):
+ú209
+§Layer 1 - The Local Quantum Net \mathcal{A}(R) (Ordered by Region Inclusion): Indexed by causal regions R of the distinguishing Lorentzian spacetime (Steps 3-4), each region carries a finite-dimensional Type I von Neu- mann algebra \mathcal{A}(R)\cong\oplus_{k}M_{n_{k}}(\mathbb{C}) acting on IX (P1). The quantum net satisfies standard AQFT region-inclu- sion isotony, R_{1}\subseteq R_{2}\Rightarrow\mathcal{A}(R_{1})\subseteq\mathcal{A}(R_{2}) (not past-to-future inclusion), and obeys microcausality [\mathcal{A}(R), \mathcal{A}(R^{\prime})]_{\pm}=0 whenever R and R' are spacelike-separated (Step 6). Full quantum noncommutativity survives in- tact at every locus.
+ú210
+»²Layer 2 The Retained Record Subalgebras M_{x}\subseteq\mathcal{A}(R_{x}) (Ordered by Causal Retention <): What propagates forward along the directed causal retention order ( z<x and z<y is strictly the classical record subalgebra M_{z}\subseteq M_{x} and M_{z}\subseteq M_{y} Applying the diamond argument above now yields a consistency theorem rather than a contradiction: any subalgebra M_{z} that can be redundantly retained in two spacelike-separated fu- ture disclosures x and y must satisfy [ M_{z},M_{z}]=0-it must be commutative (classical)! Quantum no-cloning and the classicality of broadcast records emerge automatically from the compatibility of retention and micro- causality.
+ú211
+10
+ú212ú213İ
+Ø"Ï
+4,FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)
+ú215
+91Layer 2: Retention Order < (Classical Records M)
+ú216
+	u(M_{u})
+ú217
+	x(M_{x})
+ú218
+4,incomparable [M_z, M_z] = 0 (broadcastable)
+ú219
+	y(M_{y})
+ú220
+induces causal metric
+ú221
+( z(M_{\_}z\subseteq M_{x},M_{y})
+ú222
+;3Layer 1: Local Quantum Net A(R) (Region Inclusion)
+ú223
+?7Enclosing Region R_tot: A(Rx), A(Ry), A(R_z) CA(R_tot)
+ú224
+2*\mathcal{A}(R_{x}) non-commutative MCA(R)
+ú225
+/'[A(Rx), A(R)]Â± = 0 spacelike (Step 6)
+ú226
+\mathcal{A}(R_{y})
+ú227
+!non-commutative M, CA(R)
+ú228
+A(R_{\_}z)
+ú229
+1)A(R_z) A(Rx), A(R) (no abelian collapse)
+ú230
+ —order < = metric read one way capacity = dim_R read another microcausality = incompatible quantum algebras commute while only classical M_z broadcasts
+ú231
+11
+ú232
+º±Figure 1 (Corrected Two-Layer Single Object): Left: The causal retention order < propagates classical record subalgebras M_{z} \subseteq M_{x^{\prime}},M_{y} forward from a common past z to spacelike-separated x and y; compatibility with microcausality forces broadcastable records M_{z} to be abelian. Right: Full finite-dimensional Type I quantum observable algebras \mathcal{A}(R) obey standard AQFT region- inclusion isotony (R_{1}\subseteq R_{2}\Rightarrow\mathcal{A}(R_{1})\subseteq\mathcal{A}(R_{2})) rather than past-to-future inclusion, keeping \mathcal{A}(R_{z}) fully non-commutative while [\mathcal{A}(R_{x}), \mathcal{A}(R_{y})]_{\pm}=0 holds for spacelike-separated regions.
+ú233
+{l_{P}}^{2}
+ú234
+áØRead together, the pair (order <, capacity N) fixes the metric up to (Steps 3â€“4); the local quantum net \mathcal{A}(R) supplies finite-dimensional Type I observables with finite entropy (Step 7) and derived microcausality (Step 6); and classical records M_{x}\subseteq\mathcal{A}(R_{x}) propagate along < without triggering abelian collapse.
+ú235
+Dj<
+8010. What This Establishes, and What It Does Not
+ú237ú236
+¾µWhat the chain establishes (four structural results): (1) Given a four-dimensional Lorentzian metric, local conservation, and second-order equations, the gravitational field equation can only be Einstein's up to two measured constants (Step 5). (2) Given O1 and absolute continuity of capacity in D=4. the pair (retention or- der, capacity) determines the metric pointwise up to (Steps 3â€“4). (3) Within the finite-capacity Type I set-
+ú238
+{l_{P}}^{2}
+ú239
+¦ting, the Type III_{1} horizon divergence does not arise (Step 7) and non-commutative local algebras coexist cleanly with broadcastable classical records without abelian collapse (Section 9). (4) Retention generates no- signalling between incomparable disclosures unconditionally (Lemma 6a), which lifts to microcausality via fi- nite-dimensional projection generation (Route 6d) or graded QFT fields (Route 6c).
+ú240
+ŠWhat the chain does not establish (seven open boundaries): (1) It does not derive that actual unobserved geometry solves Einstein's equations; that dynamical saddle concentration is P5, which remains Asserted. (2) It does not derive D=4 (open premise O2, entering Steps 4 and 5). (3) It does not derive G, A, or micro- {l_{P}}^{2} scopically. (4) It does not construct an analytic continuum QFT limit; although numerical continuum scaling in Physics from Within has been verified up to K_{max}=10(64,768D) an analytic continuum net remains open. (5) Route 6c does not independently prove the transfer of Soulas's fixed-background QFT theorem onto a derived spacetime (which is why Route 6d is elevated as the native finite-capacity route). (6) It does not derive spin-
+ú241ú242ĞË"Â
+4,FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)
+ú244
+³ªstatistics, the complex field C, or the C^{*} -algebraic structure while excluding all five countermodels. (7) It con- tains zero new Category (C) empirical predictions.
+ú245
+.j&
+"11. The Two Open Premises
+ú247ú246
+ZjR
+NF01: Why the Order Is Lorentzian Causal, Rather Than a Bare Succession
+ú249ú248
+¦Step 3-and through it the geometric reading of Step 6-requires the retention order to be the causal order of a distinguishing Lorentzian spacetime rather than a bare linear succession. Two partial candidates exist within the postulates, neither yet a proof. First, P1 defines capacity on boundaries, and a boundary separates; whether the separation lattice of finite-capacity boundaries necessarily organizes into a Lorentzian cone structure is the sharpest open mathematical question of the chain. Second, P4's shared overlap condition (\mathcal{A}_{OO^{\prime}}\subseteq\mathcal{A}_{O^{\prime}} non-trivial for overlapping standpoints) forces partial overlap rather than a single observer's total order-sup- plying incomparability, though not yet null cones. O1 therefore remains squarely open.
+ú250
+,j$
+ 02: Why Four Dimensions
+ú252ú251
+»²Four dimensions enters at both Step 4 (where codimension-2 area scaling \Omega^{D-2} becomes \Omega^{2}) and Step 5 (where Lovelock's theorem uniquely singles out the Einstein tensor plus \Lambda g_{\mu\nu}). Nothing in P0â€“P5 derives D=4. and the companion paper's choice of the minimal discrete-series doubleton of so(4,2) likewise presupposes 3+1 di- mensions. In this respect the framework sits in standard company alongside causal set theory, causal dynamical triangulations, loop quantum gravity, and compactified string theory-none of which derives D=4 from noth- ing-and claims no advantage over them on this point. Recording O2 as an empirical inheritance keeps the ledger exact.
+ú253
+j
+References
+ú255ú254
+ö"í
+ßRÖ
+Ó
+`
+^V[1] E. Witten, Gravity and the crossed product, JHEP 10 (2022) 008, arXiv:2112.12828. ú257
+Ÿ
+œ“[2] V. Chandrasekaran, R. Longo, G. Penington, and E. Witten, An algebra of observables for de Sitter space, JHEP 02 (2023) 082, arXiv:2206.10780. ú258
+o
+me[3] R. M. Soni, A Type I approximation of the crossed product, JHEP 01 (2024) 123, arXiv:2307.12481. ú259
+‰
+†~[4] T. Jacobson, Thermodynamics of spacetime: the Einstein equation of state, Phys. Rev. Lett. 75 (1995) 1260, gr-qc/9504004. ú260
+¬
+© [5] [ 6] L. Chataignier, P. A. HÃ¶hn, M. Lock, and F. M. Mele, Relational dynamics with periodic clocks, New J. Phys. 28 (2026) 034504, arXiv:2409.06479. C. GaÃŸ and H. C. Steinacker, Induced gravity and one-loop effective action in the IKKT matrix model, Phys. Rev. D 113 (2026) 024050. ú261
+
+ 
+½
+º±[7] A. H. Chamseddine, A. Connes, and W. D. van Suijlekom, Inner fluctuations in noncommutative geometry without the first order condition, JHEP 11 (2013) 132, arXiv:1304.8050. ú262
+Š
+‡[8] K. van den Dungen, Krein spectral triples and the fermionic action, Math. Phys. Anal. Geom. 19 (2016) 4, arXiv:1505.01939. ú263
+‡
+„|[9] J. D. Bekenstein and V. F. Mukhanov, Spectroscopy of the quantum black hole, Phys. Lett. B 360 (1995) 7, gr-qc/9505012. ú264
+“
+‡[10] V. Cardoso, E. Franzin, A. Maselli, P. Pani, and G. Raposo, Testing strong-field gravity with tidal Love numbers, Phys. Rev. D 95 ú265
++
+)!(2017) 084014, arXiv:1701.01116. ú266
+ ú267
+	
+ú268ú256
+‹‚[11] R. Wen, L. Hergt, N. Afshordi, and D. Scott, Testing the cosmological glitch with DESI DR2 and CMB, arXiv:2609.40176 (2026).
+ú269
+12
+ú270ú271³®"¥
+4,FROM DISCLOSURE TO QUANTUM GRAVITY (REV. 2)
+ú273
+›’[12] S. Balamurugan et al., Unified classification of observable spacetime fluctuations in laser interferometers, Nature Communica- tions (2026).
+ú274
+µ¬[13] S. M. Vermeulen et al. (GQUEST Collaboration), Photon-counting interferometry to detect geontropic space-time fluctuations with GQUEST, Phys. Rev. X 15 (2025) 011034.
+ú275
+ph[14] P. Zanardi, Virtual quantum subsystems, Phys. Rev. Lett. 87 (2001) 077901, arXiv:quant-ph/0103030.
+ú276
+ª¡[15] P. Zanardi, D. A. Lidar, and S. Lloyd, Quantum tensor product structures are observable-induced, Phys. Rev. Lett. 92 (2004) 060402, arXiv:quant-ph/0308043.
+ú277
+¸¯[16] S. M. Carroll and A. Singh, Quantum mereology: factorizing Hilbert space into subsystems with quasi-classical dynamics, Phys. Rev. A 103 (2021) 022213, arXiv:2005.12938.
+ú278
+À·[17] C. J. Isham, Canonical quantum gravity and the problem of time, in Integrable Systems, Quantum Groups, and Quantum Field Theories (Kluwer, Dordrecht, 1993), arXiv:gr-qc/9210011.
+ú279
+„[18] G. C. Ghirardi, A. Rimini, and T. Weber, Unified dynamics for microscopic and macroscopic systems, Phys. Rev. D 34 (1986) 470.
+ú280
+|t[19] K. J. McQueen, Four tails problems for dynamical collapse theories, Stud. Hist. Phil. Mod. Phys. 49 (2015) 10.
+ú281
+¶­[20] S. D. Bartlett, T. Rudolph, and R. W. Spekkens, Reference frames, superselection rules, and quantum information, Rev. Mod. Phys. 79 (2007) 555, arXiv:quant-ph/0610030.
+ú282
+tl[21] C. Rovelli, Relational quantum mechanics, Int. J. Theor. Phys. 35 (1996) 1637, arXiv:quant-ph/9609002.
+ú283
+ÉÀ[22] S. W. Hawking, A. R. King, and P. J. McCarthy, A new topology for curved space-time which incorporates the causal, differen- tial, and conformal structures, J. Math. Phys. 17 (1976) 174.
+ú284
+’‰[23] D. B. Malament, The class of continuous timelike curves determines the topology of spacetime, J. Math. Phys. 18 (1977) 1399. [24] D. Lovelock, The uniqueness of the Einstein field equations in a four-dimensional space, Arch. Rational Mech. Anal. 33 (1969) 54.
+ú285
+e][25] D. Lovelock, The Einstein tensor and its generalizations, J. Math. Phys. 12 (1971) 498.
+ú286
+rj[26] D. Lovelock, The four-dimensionality of space and the Einstein tensor, J. Math. Phys. 13 (1972) 874.
+ú287
+Ä»[27] P. Touboul et al. (MICROSCOPE Collaboration), MICROSCOPE mission: first results of a space test of the equivalence prin- ciple, Phys. Rev. Lett. 119 (2017) 231101, arXiv:1712.01176.
+ú288
+Œƒ[28] C. M. Will, The confrontation between general relativity and experiment, Living Rev. Relativity 17 (2014) 4, arXiv:1403.7377.
+ú289
+’‰[29] A. Soulas, A proof that no-signalling implies microcausality in quantum field theory, Found. Phys. 55 (2025) 22, arXiv: 2309.07715.
+ú290
+um[30] P. Lahti, Coexistence and joint measurability in quantum mechanics, Int. J. Theor. Phys. 42 (2003) 893.
+ú291
+zr[31] S. J. Summers, On the independence of local algebras in quantum field theory, Rev. Math. Phys. 2 (1990) 201.
+ú292
+ld[32] R. Haag, Local Quantum Physics: Fields, Particles, Algebras, 2nd ed. (Springer, Berlin, 1996).
+ú293
+ph[33] J. Yngvason, The role of type III factors in quantum field theory, Rep. Math. Phys. 55 (2005) 135.
+ú294
+‰€[34] H. Reeh and S. Schlieder, Bemerkungen zur UnitÃ¤rÃ¤quivalenz von lorentzinvarianten Feldern, Nuovo Cimento 22 (1961) 1051.
+ú295
+š‘[35] S. J. Summers and R. Werner, Maximal violation of Bell's inequalities is generic in quantum field theory, Comm. Math. Phys. 110 (1987) 247.
+ú296
+óê[36] M. RÃ©dei and G. Valente, How local are local operations in local quantum field theory?, Stud. Hist. Phil. Sci. B 41 (2010) 346. [37] P. R. Halmos, Measure Theory (Van Nostrand, New York, 1950), Graduate Texts in Mathematics 18.
+ú297
+–[38] R. F. Streater and A. S. Wightman, PCT, Spin and Statistics, and All That (Benjamin, New York, 1964; Princeton University Press, 2000).
+ú298
+13
+ú299ú300ú301¸ÂoŠñk
+!1EiNBz0d3avwt7gmeLIaUxmtqrPi2W2kG "DEgsI6uDu2AYQyLHlbxohMUVpTkJ6MGQzYXZ3dDdnbWVMSWFVeG10cXJQaTJXMmtHIAE=Â“¬Ø
+143ĞÍ qŞ$÷=Bl“>˜A?%öÇK<-sF%;rkõ=%K>B?%\øU<-/”§: Şrõ=„Ø¦>VÍA?%öÇK<-¾4» Ñu¨Êø=nZ±>VÍA?%+î<-Zï„9!Ç‚¨Êø=Ú-¼>˜A?%÷N²<-ì©; Ê2¨Êø=Ö˜È>Xâ¯>%öÇK<-V…»O
+274HF  ƒ}3ò=ê±=z¶>?%Ä6-<-#ÀŠ; „ŞÑ>šÏ=‡£’=%Ä6-<-õ¸{»×
+193ÏÌ nŞ$÷=÷N²=˜A?%\øU<-’»om¨Êø=Û=ãcA?%-u„<-Iz» İjŞ$÷=&Ò>˜A?%Â(`<-€ºa» ÈkHÙó=ì>É6B?%'Yj<-f(Ï» ´rŞ$÷=±M+>VÍA?%`‰<-3;; §@Ş$÷=–:B>ÏÖ×>%\øU<-x¼f;+
+45%# Ff0Ï>'Yê>é¢‹>%’¥<-´S“;M
+121FD nspú=•³=ãcA?%Â(`<-5s<oBŞ$÷=›VÜ=›İ>%öÇK<-‘Åì;,
+286%# \}3ò=tıñ>K¢?%—A<-Ìæ¼M
+230FD
+ t#?'Yj>Œ.º=%Â(à;-¦Š=İÊ%?Cs>[Œ=%Â(à;-N'=,
+153%# Dõ=Ä6M?ˆ±?%—A<-	:
+
+74,
+287%# i²ğ=WÜû>²:?%—A<-Èô»,
+220%#
+ 2äÄ>WÜ;>Ïƒ =%^#<-  ›:+
+22%# K¢>ph>,<%öÇË;-õÀ½<,
+273%# +[_ã=øÕ=r¯>%øÕ<-tÎ8+
+50%# É=<?öÇK>©w!=%Â(à;-LÛ?=+
+68%# ?Ê?Ù¦U?CNL=%‰ô;-.‚;ù
+253ñî z¨Êø=ÉRÇ>ãcA?%øÕ˜<-è5
+;{w¨Êø=BlÓ>ãcA?%‘¨<-.Š.» óm}3ò=84ß>‚kB?%Â(`<-qU0; ánõ=é>VÍA?%'Yj<-C[» Ğiõ=ıñò>VÍA?%'Yj<-+Ñ·» ºgspú=c"ı>ãcA?%\øU<-şŸ#; ¢HÙó=áW?ÊK°=%\øU<-Gua»M
+209FD	 pŞ$÷=îd>VÍA?%\øU<-'^<q{spú=´[x>>Ã$?%‘¨<-Õ<M
+288FD }}3ò= /?õÛ<?%Ä6-<-¸d¼~<ŞÑ>Ã¯?°±>%—A<-jâ¼,
+215%#
+ +[_ã=øÕ=r¯>%øÕ<-^xk:,
+117%# «æ`?+î=jZ+<%öÇË;-A§®¼L
+47FD D›ŠÍ>ph?c³›>%ó¹~<-Y$<EôÍ>^#?Yğ#>%*g7<-6Ñ =,
+294%# gHÙó=p(?RI?%öÇK<-‡}\¹+
+80%# €ü>—Á=0È\=%Â(à;-›^Ø<,
+189%# da?Ez =,<%öÇË;-Î•*¼,
+158%# +[_ã=ßI= ¦®>%^#<-HµZ»,
+178%# 'JõÛ>ŠôÀ>…>%øÕ˜<-(Şå»*
+4%#  ™nå>¼F>ôÍ=%Ä6-<-iÃoº“
+185‹ˆ jõ=0
+8?B?%\øU<-„Ö©¹kqŞ$÷=àĞ<?VÍA?%'Yj<-7r¼ İpHÙó=éA?É6B?%Â(`<-mŸ9 Î-HÙó=„ØF?ï•>%öÇK<-³H¼µ
+194­ª oŞ$÷=»…_>B?%\øU<-fgñ;pX¨Êø=z r>_‰¿>%]¼<-¹< ÉG	¼ı>z r>õÔÂ>%øÕ˜<-³‚» ‘lõ=ÉR‡>B?%\øU<-VéØ: ş]Ş$÷=)à>»ï?%\øU<-É¡;,
+174%# .HÙó=Û´=_‰¿>%Ä6-<-/j¸+
+51%# M>?i>MÄ=%-u<-Â}õ:M
+263FD õ=Ö˜H?‘fŠ<%—A<-‡·»zñW>Ö˜H?¸Ó4?%*g7<-…·»+
+12%#  /n?”,5?Bí=%-u<-öl»+
+82%# ‰R>İÂ=1V=%öÇË;-ÏC®:+
+90%# \õ=b>õ?%Ä6-<-Z±;n
+19hf rŞ$÷=À¡ù=VÍA?%\øU<-|R<spŞ$÷=¦>VÍA?%Â(`<-‹ı; ä!Ş$÷=qï$>Ö}g>%—A<-==,
+237%#
+ /Ş$÷=Yê?¬ôÔ>%Â(`<-‡ ª:ø
+94ñî rõ=ƒQ€>B?%—A<-Ó ;soŞ$÷=f0Š>VÍA?%\øU<-*X; ão¨Êø=I”>˜A?%öÇK<-¦\3; Ónõ=%K>VÍA?%'Yj<-i¼ Âq}3ò=Í§>‚kB?%Â(`<-wòÙ» ´uŞ$÷=ê±>*/A?%\øU<-ß),» ª Ş$÷=P9»>Ö}g>%\øU<-S¹‹¼²
+37«¨  Ûµ7>3?Òò?>%Ä6-<-”0Q;!"Œ.:>Yê?2äD>%Ä6-<-¯î:Dq;>a?2äD>%’¥<-HÆ;d#¦[9>‡æ?óÆN>%Ä6-<-ÕJË; ˆ Ûµ7>ì?!z=>%*g7<-$ò#;Ú
+128ÒÏ wõ=IÔ>B?%'Yj<-Xy“; xƒ¨Êø=¨œİ>˜A?%Å½“<-
+‚<!ü’Ş$÷=é>®	C?%÷N²<-t‹ç< rõ=$Äö>É6B?%]¼<-C°^<!‚¦¨Êø=é?˜A?%+î<-£L/< ©2HÙó=Ğõ?Ô¨>%\øU<-+«;L
+49FD 3›ŠÍ>]<?.Y>%Ä6-<-	à=4f0Ï>Â(@?6>%*g7<-¸r;»K
+2FD  #½…>Ã¯Æ= õ>%‘¨<-¯ë<$ï;§>£ >°±>%^£<-çô±=M
+226FD
+ Yğ#?^#>jZ«=%Â(à;-¾¾ß=|Ò&?•3>Ş$w=%Â(à;-cºœ>,
+212%#	 ™u_?+î=Bm<%öÇË;-=F¦<,
+146%# ñW?%Kİ>eÏƒ<%’¥<-3ø¼+
+21%# €ü>ï$K>·E<%‰ô;- €º;,
+217%#
+ ~î> />û=%^#<-  Rº,
+227%#
+ ÑëE?K!>û=%Ä6-<-  ¸»q
+131jh õ=†_-?B?%—Á<-èA»!€‚Ş$÷=I4?VÍA?%\øÕ<-¶§€< ƒ]¨Êø=:?ú?%`‰<-òM<,
+218%#
+ •ñ1>]<>eÏ=%^#<-  ¼,
+141%# Ş$÷=›V\>­É=%^#<-8{<œ
+161”‘ lõ=Œ‚>B?%Â(`<-fåD<mmHÙó=yŒ>‚kB?%'Yj<-¢< ÛpŞ$÷=ßI–>B?%öÇK<-jÌÎ; ÌpHÙó=Â( >É6B?%\øU<-Ë³H< ½zŞ$÷=˜Á¨>VÍA?%ó¹~<-õ1k» ¸rŞ$÷=‡æ³>VÍA?%Â(`<-İäv9!«¨Êø=àĞ¼>É6B?%øÕ˜<-Sá; ¼D}3ò=YêÈ>7oì>%'Yj<-k»„;+
+85%# øş?À¡ù=t£=%øÕ<-‚á9:M
+290FD |õ=)à?{Ä2?%—A<-Æ¾»}øş>Û?‡£’=%-u<-b _»,
+176%# ¢W?ˆmZ>ç”=%—A<-  Æ»,
+126%# #õ=TÎ®>†•>%'Yj<-N;²
+46«¨ 4ôÍ>3?khŸ>%—A<-MDm;5Ù™Ï>	?RI>%Ä6-<-}g:N0]Î>Ÿë?@Ñ˜>%—A<-j€b;2f0Ï>•?ª…•>%—A<-¼›´: ²óÆÎ>oá?spú=%^#<-±Íã:+
+93%# Lõ=èúc>…èõ>%Ä6-<-Ùñ“:”
+96Š  Ş$÷=ò2?VÍA?%^£<-xŒ´: ‘jŞ$÷=2‘?VÍA?%‰t<-Õ%İ» üiŞ$÷=&Ò#?VÍA?%'Yj<-¬Ğd» æ
+õ=Yê(?Ïƒ€=%^#<-^1…º,
+122%# /'Ù>f0
+>˜>%öÇË<-  )¼ú
+195òï }Ş$÷=Ez >VÍA?%`‰<-Q9;~mHÙó=.üª>B?%Â(`<-æ›Ä; ìf¨Êø=
+8´>VÍA?%’¥<-~Ó¢;!Ó‚¨Êø=ó¹¾>ãcA?%]¼<-ÉN;¼ Öo¨Êø=yÌ>ãcA?%’¥<-KÃÖ» ÆuŞ$÷=oá×>˜A?%Â(`<-…»L¼ ¼Ş$÷=e©ã>oåÒ<%øÕ<-/½(:
+
+61,
+276%# g²ğ=2‘>QB?%—A<-k»,
+130%# 3½^Ü>°Æ$?¡Ğ>%^£<-  Ú;+
+99%# da?Ez =,<%öÇË;->½(¼,
+192%# +¹á=b= ¦®>%øÕ<-¿}<9,
+207%#	 +[_ã=øÕ= ¦®>%øÕ<-È¯Ä9O
+296HF  €õ=¹w2?	<?%*g7<-&'Ò» ,>ßI6?Áˆ¸=%Ä6-<-´X»,
+239%#
+ øQö>»…?CNÌ<%*g·<-  :,
+188%# V¨Êø=ÿxY?'¹?%öÇK<-I…p;M
+203FD m²ğ=*gW?õÔB?%\øU<-§€;nW¨Êø=]\?†œ?%öÇK<-øÕù:Ù
+210ÑÎ	 lŞ$÷=öÇ‹>B?%‰t<-T$	<mmŞ$÷=ßI–>VÍA?%Â(`<-êZ<!ÛˆŞ$÷=>×Ÿ>˜A?%]¼<-Üf_<!ä¤¨Êø=Aå¬>ãcA?%Å½“<-št©; ‰¨Êø==P¹>*/A?%`‰<-$"» ‰Ş$÷=3Å>Ïƒ >%—A<-´'»,
+255%# 
+}3ò=TÎ?‚kÂ=%øÕ<-A]¿:L
+42FD 3)!Í>¦>ç”—>%—A<-gRª;4)!Í>ò2˜>c³>%*g7<-‚q|ºm
+41ge 2)!Í>*g> Â>%Ä6-<-„0_<33ôÍ> rv>}àš>%Ä6-<-‡:góÆÎ>Œ‚>	i&>%—A<-ãL-»,
+216%#
+ 0{Ä2>BlÓ=HÙs>%-u<-ª…:M
+159FD b×*>©#Ä=N8?%\øU<-FÓ8;c0×*>'Yê=†•>%'Yj<-şÈö»,
+224%#
+ 6àæ? />(À>%’¥<-ı¼›
+151“ hHÙó=—!?É6B?%\øU<-:<ijHÙó=‡&?É6B?%Â(`<-CãÉ; ÔrŞ$÷=sv+?˜A?%Â(`<-£¨‹º ÇpŞ$÷=äe0?VÍA?%\øU<-nÂ: ¸oHÙó=”,5?É6B?%'Yj<-Fî¬: ¨iŞ$÷=ÇD:?B?%\øU<-¯¦Ô: ’mõ=v??VÍA?%Â(`<-®~±» €V¨Êø=èúC?ñW?%Â(`<-KŸ¼+
+92%# Ş$÷=¼F>eÏ>%Ä6-<-wy„;,
+184%# õ=5&2?Ûµ7>%*g7<-h­;,
+232%#
+ ™u_?Ez =Bm<%öÇË;-üö;,
+198%# Oõ=&Ò?Ôaÿ>%—A<-¬Èl;×
+164ÏÌ nŞ$÷=‹{ç>VÍA?%\øU<-Š1;ofŞ$÷=ñ«ñ>B?%\øU<-”îÂ; Ök}3ò=P9û>‚kB?%\øU<-Ãiº: ÂnŞ$÷=Œ?˜A?%\øU<-e#» ±lŞ$÷=‹{?VÍA?%öÇK<-3Ÿğ; V¨Êø=;B?è›?%\øU<-ÿ}»m
+36ge ¦[9>.üê>öâ6>%*g7<-£™‰:+q;>tıñ>åx/>%Å½“<-»s^ºI	Ûµ7>àĞü>²p=%Ä6-<-ûZ»“
+147‹ˆ kõ=é>B?%Â(`<-×q¬¸ll¨Êø=Có>˜A?%\øU<- ÕÜ; Ùj¨Êø=c"ı>VÍA?%öÇK<-øtÕ: Äd¨Êø=e©? ¦.?%—A<-î)š<,
+247%# ¨Êø=>ççn>%'Yj<-½ÄŞºM
+107FD o²ğ=UUU>; B?%—A<-Ib4;pO¨Êø=ph>eÏ?%\øU<-ÙíŠ:O
+278HF  ‚}3ò=\øU>D\@?%—A<-µo“¼ ƒ+Ã¤ >õ@e>£Ş…>%*g7<-n‹¸+
+28%# K¢>ó¹?ç”—<%Â(à;-µì<+
+58%# M>?†_-?‚kB=%Â(à;-©‘t»,
+234%#
+ ³A?Õâ>CNÌ<%÷N²<-  »ú
+250òï nŞ$÷=¨œ]>VÍA?%öÇK<-Óá:oqHÙó=nZq>É6B?%öÇK<-‘º; ápõ=é>VÍA?%Â(`<-|–» ÒnŞ$÷=öÇ‹>˜A?%Â(`<-'ó¶»!Á“¨Êø=Ò•>VÍA?%øÕ˜<-<­< Õpõ=K¡>B?%Â(`<-Åz˜< ÆVõ=±M«>ï?%\øU<-P=¶
+167®« {…>÷N2?N8?%‰t<-Ax;|s¼ı>*g7?•ê7?%‰t<-¹•1; ğu¡Ğ>Ú-<?Ûµ7?%ó¹~<-…Ç	<!æ…¡Ğ>ƒQ@?iL7?%Ã¯Æ<-b‚º ìyñW>‹{G?— ?%Å½“<-Ñ™9,
+222%#
+ (À> rv>Ô¨=%^#<-  –;+
+52%# M>?)à>‚kB=%‰ô;-ÚHæ»+
+83%# oåR>´[ø=)!M>%*g7<-q»ˆ<L
+98FD lŞ$÷=ÈË`?˜A?%'Yj<-&¨½»mpŞ$÷=ûãe?B?%\øU<-œİ›¹L
+69FD ²3?¨\?€ü>%Ä6-<-	»Á9øş?ƒQ`?¨Êø=%*g7<-gz¸¼,
+249%# EŞ$÷=£€C>/n?%öÇK<-K¡ò:,
+292%# qõ=ó¹?—ÿ%?%*g7<-˜4ì:O
+284HF  õ=3Å>”ã=?%*g7<-(ğº ‚=ŞÑ>üjÌ>Â–¬>%*g7<-ëd•»M
+280FD ~HÙó=Œ>õÛ<?%*g7<-ò¡:.Y>ßI–>Æà<%‰ô;-Üó;o
+154hf xõ=ıñR?VÍA?%øÕ˜<-jÇ6»yo¨Êø=ºşX?ãcA?%’¥<-yr9º é_õ=2‘^?Õ?%\øU<-R3$¼,
+260%# }}3ò=)?•ê7?%—A<-ã¹*
+3%#  cŞ$÷=e©#>˜A?%‰t<-åcí;+
+81%# eÏ>À¡ù=Áˆ¸<%Â(à;-E«‰<,
+105%# ¨Êø=¿>RI”=%^#<-M²®;,
+163%# PŞ$÷=Û>.Y?%\øU<-¸r†»,
+120%# +[_ã=øÕ=r¯>%øÕ<-®ÌÙ9O
+277HF  €²ğ=÷N2>Ec:?%—A<-ÏŠ§» øş>—A>2äD>%*g7<- ˆ$»,
+102%# +[_ã=øÕ= ¦®>%øÕ<-ˆå"9,
+145%# ‰¸ ?u„Ø>Ş$w=%øÕ<-{†Æ¼M
+257FD ²ğ=$Ä?,<%Ä6-<-íGW7Q…>$Ä?ğœò>%Ä6-<-îGW7L
+39FD ¦[9>›V<?6>%’¥<-Y´º  Œ.:>Â(@?g>C>%*g7<-×k»“
+165‹ˆ o×*> r?Ûµ7?%‰t<-2¼»pg¡Ğ>P9?"7?%'Yj<-²+‘» Øh‡£>   ?•ê7?%‰t<-cW)» ÁS¼ı>qï$? lÉ>%-u„<-T£¼±
+38ª§ Œ.:>2‘?ì?>%*g7<-™Š×;"Áˆ8>–:"?¾lP>%*g7<-Ë–<Bq;>~5&?‡£>%*g7<-¤+È9\!Œ.:>Ä6-?óÆN>%öÇK<-+Ùô;~q;>¦0?J">%'Yj<-şZ“<,
+291%# lHÙó=‚Ê?Õ?%*g7<-&5;+
+86%# ·E?ƒQÀ=©w!=%‰ô;-¯q†¹,
+197%# Ş$÷=0
+ø>6>%‰t<-k«;µ
+179­ª kõ=¿Ú>B?%Â(`<-ÚÂ»lm}3ò=kLä>É6B?%Â(`<-¦ÿ» ÚhŞ$÷=N+î>VÍA?%Â(`<-òÄ» ÃkŞ$÷=0
+ø>B?%Â(`<-;Q» ¯M¨Êø=K?Ïƒ ?%öÇK<-'o<M
+245FD vŞ$÷=÷N²=B?%Â(`<-€E;w2õ=‚ÊÙ=r¯>%\øU<-˜2Ò»-
+231&$
+  –)!M>5&’>†œ?%-u<-¼¥S:Ø
+182ĞÍ m²ğ=äe?‚kB?%öÇK<-}(< n˜Ş$÷=”,?VÍA?%-u„<-9vQ9 ‡nŞ$÷=‚Ê?˜A?%Â(`<-jf©» öf¨Êø=v?˜A?%öÇK<-$ ¥: İl¨Êø=e©#?ãcA?%'Yj<-*`w» ÊV¨Êø=Yê(?ŞØ?%Â(`<-«Ê&;L
+67FD F¤?Q>]\?x¨Ê>%*g7<-LHÒ:G#oåR>ƒQ`?¾lP>%*g7<-G,FºM
+150FD w¨Êø=ßI?ãcA?%—A<-et<x;€ü>ˆm?Ûµ·>%—A<-šV*=+
+55%# M>?±Më>‡öé=%‰ô;-™4.¼¶
+199®« Ş$÷='Y
+?˜A?%ó¹~<-Ö¥º €pŞ$÷=ŞÂ?˜A?%Â(`<-:(R¼ ñsŞ$÷=‰?VÍA?%'Yj<-¹Ï» ånõ=À¡?VÍA?%Â(`<-Uz¼ ÔqŞ$÷=ph?ƒr<?%'Yj<-R¢[»+
+31%# ¦[9>ï$K>,=%Ä6-<-Ô<,
+138%# +[_ã=ßI= ¦®>%^#<-…Ø·ù
+109ñî qHÙó=ì×>‚kB?%\øU<-æM‘;ruŞ$÷=Õâ>˜A?%Â(`<-Lôzº èqŞ$÷=4Ÿë>VÍA?%'Yj<-l8!¼ ÚmŞ$÷=~õ>˜A?%\øU<-3h» Èn¨Êø=ú\ÿ>*/A?%\øU<-2Û„» ·oõ=î?VÍA?%\øU<-I‘» §}3ò=`	?Bm=%^#<-Á_Ê»M
+142FD uõ=À¡y>É6B?%öÇK<-à¦l;v
+HÙó=9»…>û‡=%Ä6-<-İĞ:M
+134FD vŞ$÷=%K]?˜A?%Â(`<-s!:wqHÙó=—a?VÍA?%ó¹~<-Ó‰çºo
+116hf kHÙó=‚ÊY?B?%\øU<-+‘qºlrŞ$÷=2‘^?˜A?%Â(`<-œ©F» ßlŞ$÷=£€c?˜A?%'Yj<-ædo»
+268m
+48ge ;f0Ï>Ä6-?†•>%ó¹~<-Ê²Û;<8f0Ï>²Ô1?˜š>%*g7<-¼å^<uÙ™Ï>Ù¦5?û>%‰ô;-˜§º“
+238‹ˆ
+ kHÙó=¬1?B?%Â(`<-?]:lkŞ$÷=!?ãcA?%'Yj<-Íc» ØmHÙó=Íç?É6B?%'Yj<-
+1Ô: Æl¨Êø=»…?˜A?%^£<-¡º+
+75%# «æ`?+î=Áˆ8<%Â(à;-C¦t¼m
+34ge !Œ.:>„Ø¦>2äD>%Ä6-<-É³;" q;>TÎ®>2äD>%*g7<-1›<CÛµ7> r¶>û=%^#<-x@+<+
+29%# K¢>Ä6-?jZ+<%‰ô;-\*¥»n
+44hf Vf0Ï>İÂ>ŞÑŸ>%øÕ˜<-‚³È<W0óÆÎ>Í>Ä²”>%\øU<-ú‰š< ˆóÆÎ>b›Ö>CNÌ<%öÇË;-‚–Vº¾
+97·´ rŞ$÷=a0?˜A?%'Yj<-ğ»%»stHÙó=”,5?‚kB?%\øU<-™÷-; èzŞ$÷=ÿx9?˜A?%ó¹~<-*Ù; ãoŞ$÷=µâ>?˜A?%Â(`<-Èâ¸¹ Ók¨Êø=èúC?˜A?%Â(`<-µzº!¿‡¨Êø=I?*/A?%’¥<-¿€»!Ç…õ=÷N?VÍA?%Å½“<-5Ÿ< Í|Ş$÷=IT?VÍA?%`‰<-:ãîº ÊMŞ$÷=À¡Y?é©?%\øU<-0â…»+
+24%# eÏ>‹{§>Áˆ8<%öÇË;-?õ9µ
+168­ª m}3ò=tıQ?É6B?%Â(`<-°zX»nlŞ$÷=§W?˜A?%Â(`<-+—3¼ ÛqHÙó=WÜ[?É6B?%Â(`<-bGóº ÍtŞ$÷=Šô`?ãcA?%Â(`<-Å;©» Â.HÙó=9»e?ŞÑŸ>%'Yj<-tè7¼à
+95ÙÖ nõ=f0Ê>VÍA?%\øU<-ók9o|>ü=IÔ>*/A?%’¥<-E[<!ì’}3ò=µâŞ>‚kB?%øÕ˜<-(%Ïº ÿpŞ$÷=4Ÿë>˜A?%‰t<-¶Hº ğx¨Êø=”,õ>˜A?%’¥<-{©»!éŠ¨Êø=£ ?ãcA?%^£<-…D	; ôjŞ$÷=Ã¯?˜A?%Â(`<-@G¡¼ ßõ=;B?©w!=%-u„<-  ‘º ëgï;'>öÇ?=®6?%ó¹~<-ú¿e» ÓMŞ$÷=¬1?spú>%\øU<-†?¼,
+172%# +[_ã=ßI= ¦®>%^#<-ud!»o
+235hf
+ vŞ$÷=kLä>; B?%`‰<-Š<wp¨Êø=äeğ>˜A?%Â(`<-³èÓ; èm¨Êø=Dóù>7?%Å½“<-´³º:-
+265&$  †HÙó=z R?VÍA?%—A<-Ûn>»*
+7%#   ¦.>UU•>Ÿ´©=%Â(à;-¢<,
+187%# *Ş$÷=5&R?ì¿>%Â(`<-cÕÂ:,
+149%# õ=TÎ?eÏƒ>%Â(`<-Ò® =M
+221FD
+ 7oì>ıñ2>eÏ=%öÇË;-9"¼/ºè>°ÆD>ì?=%^£;-‚½€½+
+53%# M>?‹{§>MÄ=%’¥<-ÏµÅ:n
+225ge
+ «Œ?K!>û=%Ä6-<-  ğ¸/n?Ñ|.>Ş$w=%^£;-ur×»#m}?0
+8>Áˆ8=%öÇË;-<P:+
+25%# €ü>-uÄ>oåR<%Â(à;-i ;,
+229%#
+ 
+*?¢ù\>}à=%^#<-  Û:n
+219ge
+ 8*‰>$Ä6>š|Y=%‰ô;-­¾n„‡>Šô@>‡öi=%‰ô;-†)·½«“‰>Ü;I>Ù™O=%‰ô;-ÛÛ¼“
+240‹ˆ
+ l¨Êø=~5&?˜A?%`‰<-§äZ9mnŞ$÷=4Ÿ+?˜A?%'Yj<-AñÚº ÜmŞ$÷=g·0?˜A?%Â(`<-›:í» ÊRõ=Ù¦5?×*?%Â(`<-ø»Ëº,
+202%# ?Ş$÷=÷N?dÁ?%‰t<-2J;
+
+89L
+33FD #Œ.:>¦>)!M>%Ä6-<-h±À¹$Œ.:>oá—>5 ­=%*g7<-¾Ó»*
+5%#  &å>¨œ]>Ù™Ï=%-u<-1×Ê:œ
+175”‘ nŞ$÷=‡æ=VÍA?%Â(`<-Éb;opõ=@^>˜A?%'Yj<-ôK•¹ àpŞ$÷=¿>VÍA?%Â(`<-h; ÑrHÙó=Ä6->É6B?%'Yj<-è5» ÄlŞ$÷=–:B>˜A?%Â(`<-½Óº ±yŞ$÷=<ÉR>•ê7?%]¼<-Õ^+»!«‚Ş$÷=N+n>VÍA?%’¥<-ûÃ­: ®HÙó=İ‚>öâ6>%^#<-wÆ–º-
+289&$  ‚õ=·ğ?Û®=?%—A<-\Ò¼M
+264FD Ş$÷=GˆM?spz<%öÇK<-ÇRF»wñW>GˆM?°1?%—A<-ÇRF»o
+262hf HÙó=>×??¼ı<%—A<-ã%¼|&²>>×??Œ.:?%*g7<-ä%¼ /Ã¤ >e©C?~î>%Ä6-<-™İº,
+281%# sHÙó=>×Ÿ>ï;'?%*g7<-;N
+282GE }3ò=d©>äj;?%öÇK<-ãK$» €,ŞÑ>ñ«±>û‡>%Ä6-<-Éi‘;+
+72%# UÆG?c"]?¼ı=%’¥<-‡—~<´
+11­ª  kŞ$÷=‚Ê?VÍA?%Â(`<-l*¼loŞ$÷=ó¹?VÍA?%\øU<-Ùƒ®: Ükõ=£€#?B?%Â(`<-)±: ÈpHÙó=Ö˜(?É6B?%öÇK<-Ò!@» ¹1Ş$÷=†_-?$–¥>%öÇK<-wf»“
+129‹ˆ p}3ò=×?õÔB?%\øU<-W4—;qn¨Êø=
+8?˜A?%öÇK<-ÑH;< àp¨Êø=7­?˜A?%'Yj<-~0î; ÑŞ$÷=í?ì?>%öÇK<-ô2Z:»
+13´±  9õ=O²4?CNÌ>%Â(`<-ìı<:0?Û4?˜A>%*g7<-'û¼Qq¨Êø=Dó9?˜A?%öÇK<-0)Z; ÃkŞ$÷=µâ>?VÍA?%öÇK<-¨}Ä; ¯nHÙó=&ÒC?É6B?%\øU<->º: kŞ$÷=pH?˜A?%Â(`<-½ïH» ŠrŞ$÷=GˆM?˜A?%\øU<-¹Ä&; ısŞ$÷=÷NR?˜A?%\øU<-õó‡º ñ}3ò=´[X?•ñ1=%øÕ<-Jn©¼+
+84%# ?Ê?ƒQÀ=CNL=%‰ô;-¸é[;+
+59%# M>?àĞ<?[_c=%Â(à;-…Ğ¼,
+144%# wšÖ>u„Ø>>Ã¤=%øÕ˜<-!û³=÷
+261ïì HÙó=T.?¼ı<%—A<-Íq9õ=h>7?Áˆ¸;%Ä6-<-]»	¼ı=§7?Áˆ8<%Ä6-<-]»	}×*>T.?¦[9?%—A<-Íq9 ‡©w!>÷N2?1Ö=%-u<-j
+?¼ ™|ñW>§7?N8?%Ä6-<-]» –,>P9;?‚kB=%‰ô;-hƒf;+
+65%# €ü>àĞ\?Áˆ¸<%Â(à;-NQ<¸
+233°­
+ ~[>~5¦>ş—:?%Â(`<-÷s; ’…>Ñ|®>3ò8?%`‰<-În*9!’ˆAß>*g·>3ò8?%ó¹~<-T( º!›·[>ŠôÀ>¦[9?%‰t<-u)H< Ó][>`É>ì¿>%-u„<-0”œ;,
+114%# ]õ=—A?u2?%*g7<-#›é;M
+259FD HÙó=-u$?¼ı<%Ä6-<-–Ê½;`×*>-u$?¼ı?%Ä6-<-–Ê½;ù
+139ñî oŞ$÷=÷N²=˜A?%'Yj<-{w»phŞ$÷=›VÜ=˜A?%\øU<-¨Á_; Ù¨Êø=çsı=‚kB=%`‰<-…ê%º áq°1>çsı=Ó 4?%øÕ˜<-…GXº Ó¨Êø=Å½>©w¡=%÷N²<-JB¼ èboåR>ò2>–ø+?%\øU<-ş¾º Ë"Ş$÷=ŞÂ/>š|Y>%—A<-MÃ;,
+270%# ™u_?+î=spz<%Â(à;-İV<,
+299%# ™u_?+î=spz<%Â(à;-c““<,
+295%# }HÙó=†_-?À>?%—A<-˜{ô¼+
+16%# +[_ã=øÕ= ¦®>%øÕ<-õĞ„9,
+266%#  .Y>b›V?x¨J>%Ä6-<-øÂW¼L
+43FD 8óÆÎ>õ@¥>¡Ğ‘>%‰t<-j’<9f0Ï>×¯>‡öé=%Ä6-<-èÓ<N
+62HF  …HÙó=ÍG?¾??%*g7<-hâ; †õ=·ğK?Áˆ¸=%^#<-òÿÔ»M
+127FD yõ=jÅ½>B?%öÇK<-Õ5¿:zŞ$÷=¼Æ>×*>%—A<-YÉß;,
+155%# Pa?Ez =¼ı<%*g·;-  <»,
+123%# HHÙó=äe0>î>%\øU<-Š±:r
+285ki  HÙó=b›Ö>À>?%—A<-ï»!‚‚HÙó=Â(à>À>?%öÇK<-öæ
+» …ŞÑ>é>ç”—<%Â(à;-KŸ³<L
+56FD M>?¶i?·E=%‰ô;-ı‹»M>?a?Bí=%-u<-¸
+5¼ú
+200òï o²ğ=x’%?‚kB?%'Yj<-—ÎU¼pn¨Êø=«ª*?ãcA?%'Yj<-y]—¼ ßmõ=š/?B?%Â(`<-?G°¼ ÍmŞ$÷=O²4?˜A?%Â(`<-c±|»!»ƒŞ$÷=7­8?˜A?%^£<-€ ½ ¿qŞ$÷=ó¹>?˜A?%Â(`<-Ûu•¼ ±JŞ$÷=&ÒC?µV?%\øU<-°ª´¼›
+241“
+ h²ğ=¢ù<?õÔB?%'Yj<-(·ÄºilŞ$÷=éA?˜A?%Â(`<-DZ¼ Öh¨Êø=‡F?ãcA?%øÕ˜<-p«9 ¿U¿M?Ã¯F?ì¿<%÷N²<-  c< ËnŞ$÷=AåL?VÍA?%Â(`<-Õ » ºkHÙó=²ÔQ?B?%Å½“<-'±» ¦j}3ò=ìW?; B?%'Yj<-Áß/¼ ‘o¨Êø=]\?ãcA?%'Yj<-l	rº,
+166%# "ˆŞ>sv+?ÆÀ>%‰t<-`İº,
+293%# cõ=£€#?×*?%öÇK<-wÜ„º“
+177‹ˆ ]×*>b›–>•ê7?%\øU<-ú0è;^j¼ı>Ez >Ûµ7?%'Yj<-: Éd¼ı>«ªª>T8?%Â(`<-³,õ: ®f¼ı>‰´>Œ54?%Â(`<-×Šå;L
+32FD "Œ.:>*g>“ÕI>%Ä6-<-šK–;#Áˆ8>§w>…>%^#<-òŠ$;,
+106%# <õ=0
+8>­É>%öÇK<-½[r¹+
+10%#  õ=Å½?!z½=%øÕ<-íe»+
+70%# øş?kLd?Áˆ¸<%^#<-şÿ_ºo
+258hf õ=•³?‘fŠ<%Ä6-<-Œõ;|ñW>•³?öâ6?%Ä6-<-Œõ; ©w!>»…?9‹Ô=%-u<-æ'-»L
+27FD K¢>¶i?ç”—<%Â(à;-£æg<eÏ>"=?ç”—<%Â(à;-ºj­<,
+112%# Ş$÷=Dó9?~î>%*g7<-h¤:+
+23%# eÏ>/ƒ‘>Áˆ8<%öÇË;-3_v»+
+26%# K¢>·ğë>Áˆ8<%Â(à;-Ù„<+
+57%# M>?ó¹?Rœë=%-u<-L¤ß»,
+204%# da?+î=,<%öÇË;-EZ;+
+40%# ôÍ>ï$K>jZ+=%-u<-Y;â¸œ
+108”‘ lŞ$÷= /ƒ>VÍA?%öÇK<-œZ9;mpõ=>É6B?%öÇK<-0ìú; Şmõ=b›–>É6B?%öÇK<-B¿¤;!ÌŒ¨Êø=Â( >VÍA?%Å½“<-Bª; Ùt}3ò=4Ÿ«>; B?%\øU<-tñ0< Îo}3ò=~µ>‚kB?%\øU<-/M¸; ¾i²ğ=v¿>‚kB?%Â(`<-˜,*º ¨IŞ$÷=YêÈ>k»ö>%\øU<-]5»+
+54%# M>?-uÄ>Bí=%-u<-ÿ¨I¼+
+30%# €ü>¨<?Bm<%Â(à;-„©Ô<N
+275GE õ=§÷=WÔ;?%*g7<-¶¬–¼ €+øş>lÓ
+>8*‰>%Ä6-<-È¸E»,
+252%# Ş$÷=c"½>x¨J>%—A<-*¯¦;,
+135%# Pa?+î=eÏ<%Â(à;-6:;,
+283%# kõ=ÓŠ»>†•?%*g7<-t9Ö9,
+244%# +[_ã=ßI= ¦®>%^#<-ßK¸M
+228FD
+ É6B?×/>Ş$w=%’¥;-vz[=“ÜC?7­8>WÔ;=%*g·;-g=+
+64%# €ü>šÏU?0È\=%Â(à;-r<
+35‰† #¦[9>©#Ä>È/H>%*g7<-­…<$Ûµ7>öÇË>6>%Ä6-<-ÄíÇ:B)Œ.:>5&Ò>“ÕI>%’¥<-‡‘ÛºlŒ.:>¢ùÜ>Ÿ´©=%Ä6-<-;-:M
+103FD nŞ$÷=•³=VÍA?%Â(`<-p%<ohŞ$÷=›VÜ=WÛ5?%\øU<-Ó<ç:Ú
+208ÒÏ	 s[>İÂ=3ò8?%—A<-•ÏZ; t×*>Û´â=Ûµ7?%ó¹~<-mVf» “u&²>-u>Áˆ8?%—A<-±$<!‰µñW>¿>T8?%+î<-_+;!¿ñW>x’%>N8?%’¥<-3q: Á9v9>J–:>jZ«>%—A<-Â§Ê:,
+132%# fÏƒ€>–:B?|%ş>%Ã¯Æ<-õP=,
+181%# õ=¤
+?^U>%—A<-{{ ;+
+18%# Ş$÷=*g·=2äD>%Ä6-<-óoŒ<+
+66%# oåR>šÏU?Ù™O=%Â(à;-
+p;O
+297HF  „HÙó=b;?”ã=?%Ä6-<-£Á9 …c}3ò=Â(@?3?%öÇK<-åşO»M
+298FD ~HÙó=qïD?Å9?%\øU<-§¹»,>Ü;I?²:™=%^#<-ØÉš»+
+87%# UÆG?Íçú=RI=%’¥<-,#ˆ<ù
+110ñî lççî=ê?õÔB?%'Yj<-!;¼mg²ğ=\ø?; B?%öÇK<-\¼ ÕoHÙó=¿?B?%*g7<-1 Ü» ÅpŞ$÷=}®?VÍA?%\øU<-´KË» ¶uõ=qï$?VÍA?%Â(`<-Ÿ¶W¼ ¬mŞ$÷=ãŞ)?˜A?%Â(`<-s}» š.Ş$÷=÷.? Â>%\øU<-¡üb¼×
+124ÏÌ nõ=÷N>É6B?%öÇK<-4] 9op}3ò=Õb>É6B?%\øU<-ç;Ùº àlŞ$÷=šÏu>ãcA?%\øU<-$1à» ÍsŞ$÷=-u„>˜A?%'Yj<-Õõµ¼ ÁnŞ$÷=’¥>B?%\øU<-uGÃ: °eŞ$÷=oá—>— ?%'Yj<-è•ŒºM
+279FD }HÙó=À¡y>”ã=?%*g7<-ãNˆ;~8øş>&Òƒ>Ÿ´©>%—A<-}[»+
+71%# ÑëE?šÏU?©w!=%Â(à;-WcŒ:o
+133hf qõ=svK?; B?%Å½“<-Ñ®;rq¨Êø=êQ?VÍA?%öÇK<-¿‡< ä¨Êø=\øU?K¢>%øÕ<-yÛ¶9,
+169%# Pa?b=¼ı<%Â(à;-É¶c<ù
+211ñî	 n}3ò=¿Ó>‚kB?%Å½“<-Ôˆ;okõ=µâŞ>B?%Â(`<-œLr¼ Û}¨Êø=˜Áè>˜A?%+î<-
+£ ¼ Ùq¨Êø=
+8ô>*/A?%’¥<-ùH» ËmŞ$÷=}®ÿ>VÍA?%+î<-vä’º ¹mŞ$÷=9»?˜A?%\øU<-×@» §
+HÙó=lÓ
+?‘fŠ=%—A<-ÅXx=,
+223%#
+ 2[?5&Ò=š)‚>%øÕ<-ºb;M
+269FD yHÙó=P9[?•ê7?%—A<-b=ä¼z.Y>84_?•ñ1=%Ä6-<-#¹½+
+78%# +[_ã=øÕ=r¯>%øÕ<-^k:o
+115hf rŞ$÷=Ö˜H?VÍA?%\øU<-ù¬;stõ=†_M?B?%Â(`<-!!O» è2Ş$÷=¹wR?>Ã¤>%öÇK<-O'™ºµ
+160­ª h&²>f0
+>z½8?%\øU<-À0x6if¡Ğ>%K>"7?%Â(`<-»”< Ğe‡£>ñ«1>¯7?%’¥<-¾%; ¶k…>Ü;I>Áˆ8?%Â(`<-ËÑ: ¢ñW>›V\>Bm<%Ä6-<-ø…¹;Ã
+8½º  fÓ->»…Ÿ>Ÿ´)?%öÇK<-fò;gf ¦.>‘¨>,K)?%öÇK<-‘¤í; Îd ¦.>ê±>æ)?%öÇK<-È; ³d ¦.>À¡¹>æ)?%öÇK<-È
+Ö< ˜c ¦.>–:Â>,K)?%\øU<-ÛC< üeÓ->öÇË>æ)?%—A<-P÷y< âm ¦.>Ì`Ô>æ)?%-u„<-IÎ< Ğo5 ->84ß>ËR*?%*g7<-35Ë: Ài ¦.>Íç>,K)?%öÇK<-¦A½» ªgåx/>äeğ>ºá(?%-u„<-&áÛ» ’n ¦.>Íçú>æ)?%'Yj<-£U» 	fO-,>é?*?%öÇK<-Ø\»» è	GO-,>@^?ççî>%öÇK<-ÔëU»Ğò":
+8"4
+!1EiNBz0d3avwt7gmeLIaUxmtqrPi2W2kGapplication/pdf0
