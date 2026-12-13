@@ -36,13 +36,14 @@ class Test04ContinuumAndMinisuperspace(unittest.TestCase):
         r_mid = 0.5 * (r_lin + r_quad)
         self.assertAlmostEqual(r_mid, 36.6954, places=3)
 
-        # Implied UV cutoff Λ_PQG from (c_EH/k_W)_∞ and g_GUT^2 = 4π / 41.5
-        # Relation: M_{Pl,red}^2 / Λ_PQG^2 = (c_EH / k_W)_∞ * (1 / (2 * ...)) -> verify exact calibration
-        # From Paper: g_GUT^2 = 4π/41.5 = 0.3028 => M_Pl,red / Λ_PQG = 7.830 ± 0.032 => Λ_PQG ≈ 3.11e17 GeV
+        # Implied UV cutoff Λ_PQG from the fitted ratio and g_GUT^2 = 4π / 41.5, using
+        # M_Pl,red / Λ_PQG = ((c_EH/k_W)_∞ / (2 g_GUT^2))^{1/2}. The paper quotes only the
+        # order of magnitude, 3e17 GeV; the figures below are the arithmetic of that relation
+        # at the fitted ratio r_mid.
         M_Pl_red = 2.435e18  # GeV
-        ratio_M_Lam = 7.830
+        ratio_M_Lam = 7.784
         Lambda_PQG = M_Pl_red / ratio_M_Lam
-        self.assertAlmostEqual(Lambda_PQG / 1e17, 3.11, delta=0.02)
+        self.assertAlmostEqual(Lambda_PQG / 1e17, 3.13, delta=0.02)
 
     def test_three_tier_minisuperspace_var_scaling_and_coherence(self):
         """Tag (A)/(B) Illustration: Harmonic minisuperspace oscillator H = p^2/(2C) + (1/2) C ω^2 (a - a0)^2
