@@ -18,6 +18,10 @@ class Test04ContinuumAndMinisuperspace(unittest.TestCase):
             N_M = int((K + 1) * (K + 2) * (2 * K + 3) // 6)
             self.assertEqual(128 * N_M, dim_e)
 
+        # The two arrays below are external inputs: they were computed outside this
+        # repository and are transcribed here, not derived by any code in it. Nothing in
+        # this module computes the spectral action, so these values are checked for
+        # internal consistency only, not reproduced.
         cEH_over_C = np.array([0.185215, 0.153147, 0.138510, 0.130544, 0.125571])
         kW_over_C = np.array([0.005775, 0.004515, 0.003989, 0.003707, 0.003533])
         ratios = cEH_over_C / kW_over_C
@@ -30,7 +34,7 @@ class Test04ContinuumAndMinisuperspace(unittest.TestCase):
         r_lin = np.polyval(np.polyfit(x[1:], ratios[1:], 1), 0.0)
         r_quad = np.polyval(np.polyfit(x, ratios, 2), 0.0)
         r_mid = 0.5 * (r_lin + r_quad)
-        self.assertAlmostEqual(r_mid, 37.128, delta=0.45)
+        self.assertAlmostEqual(r_mid, 36.6954, places=3)
 
         # Implied UV cutoff Λ_PQG from (c_EH/k_W)_∞ and g_GUT^2 = 4π / 41.5
         # Relation: M_{Pl,red}^2 / Λ_PQG^2 = (c_EH / k_W)_∞ * (1 / (2 * ...)) -> verify exact calibration
