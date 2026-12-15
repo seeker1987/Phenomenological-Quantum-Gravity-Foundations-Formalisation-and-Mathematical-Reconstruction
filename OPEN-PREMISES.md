@@ -1,6 +1,6 @@
 # The nine open premises
 
-Section 6 of the paper collects nine hypotheses that the postulates do not supply. This is that
+Section 2 of the paper collects nine hypotheses that the postulates do not supply. This is that
 list, so a reader sees it in ten seconds rather than at the end. Nothing here is softened; the
 wording follows the paper.
 
