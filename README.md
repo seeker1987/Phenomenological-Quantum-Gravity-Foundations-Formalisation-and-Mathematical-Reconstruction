@@ -5,7 +5,7 @@ Chandan Rai, December 2026.
 This repository holds one paper and the apparatus behind it: a Lean 4 formalisation of the algebraic
 core of the derivation, a Python suite that runs the physics and the cosmology, and the negative
 ledger of what does not work. The paper starts from what a finite, situated observer can disclose and
-derives quantum field theory and gravitation as two regimes of one structure, on seven hypotheses it
+derives quantum field theory and gravitation as two regimes of one structure, on nine hypotheses it
 states rather than derives.
 
 ## How the results are tagged
@@ -71,7 +71,7 @@ inside.
 
 `tests/` holds the six test modules and the master runner, unmodified. `lean/` holds the formalisation
 and its own README and verification log. `paper/` holds the paper and its source. `results/` carries
-the cosmology tables as printed, with the baseline they use. `OPEN-PREMISES.md` collects the seven
+the cosmology tables as printed, with the baseline they use. `OPEN-PREMISES.md` collects the nine
 hypotheses in one page, and `NEGATIVE_LEDGER.md` and `VERIFICATION_AUDIT.md` record what fails and
 what was actually run.
 
