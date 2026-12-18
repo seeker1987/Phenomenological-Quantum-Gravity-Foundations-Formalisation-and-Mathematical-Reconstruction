@@ -48,6 +48,13 @@ current or near-term redshift-space data, which the paper states plainly.
 The falsifier is Euclid with DESI DR3 finding `G_cosmo >= G_N`, or suppressed growth, at more than
 3 sigma.
 
+## Licensing
+
+The code is released under the MIT licence: the Lean 4 files under `lean/`, the Python tests under
+`tests/`, and the notebook. The paper text and figures under `paper/` are the author's copyright, all
+rights reserved. `LICENSE` states both; GitHub reports the combination as "Other" because the
+carve-out is not a licence it recognises.
+
 ## Running it
 
 ```bash
