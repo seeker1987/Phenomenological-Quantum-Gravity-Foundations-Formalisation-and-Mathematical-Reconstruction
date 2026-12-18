@@ -281,7 +281,7 @@ triples~\cite{vandenDungen2016}.
 
 \emph{Verification.}
 \begin{itemize}
-  \item Lean 4.14.0 core, no Mathlib: Clean \texttt{lake build} succeeds with \texttt{0} errors, \texttt{0} warnings ($920$ lines, $7$ modules, $34$ theorems). \texttt{AuditAll.lean} confirms $12$ zero-axiom theorems, $6$ \texttt{[propext]}-only, $16$ \texttt{[propext, Quot.sound]}; zero \texttt{sorryAx}, zero custom axioms, zero \texttt{Classical.choice}, zero compiler-trust axioms. Four definitional lemmas are not cited as physical results. Companion module \texttt{PQG/TwoLayerNet.lean} formalizes Lemma~6a, Abelian-Collapse No-Go, and Broadcast-Classicality (the repository workflow reruns the build and the audit on every push; no hosted run of it is claimed here).
+  \item Lean 4.14.0 core, no Mathlib: Clean \texttt{lake build} succeeds with \texttt{0} errors, \texttt{0} warnings ($953$ lines, $7$ modules, $34$ audited theorems). \texttt{AuditAll.lean} confirms $12$ zero-axiom theorems, $6$ \texttt{[propext]}-only, $16$ \texttt{[propext, Quot.sound]}; zero \texttt{sorryAx}, zero custom axioms, zero \texttt{Classical.choice}, zero compiler-trust axioms. Four definitional lemmas are not cited as physical results. Companion module \texttt{PQG/TwoLayerNet.lean} formalizes Lemma~6a, Abelian-Collapse No-Go, and Broadcast-Classicality (the repository workflow reruns the build and the audit on every push; no hosted run of it is claimed here).
   \item Python suite: \texttt{python3 tests/run\_all\_tests.py} passes all nineteen tests in under a second (0 failures, 0 errors), reproducing every algebraic, cosmological, and Negative Ledger check above.
 \end{itemize}
 
