@@ -124,5 +124,5 @@ one.
 
 ---
 
-Source: Section 6 ("The open premises") of `paper/physics-from-within.pdf`. The table above is
-Table 1 of the paper. If the two ever disagree, the paper is correct and this file is the error.
+Source: Section 2 (Assumptions) of `paper/physics-from-within.pdf`. If the two ever disagree, the
+paper is correct and this file is the error.

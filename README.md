@@ -24,7 +24,7 @@ Nothing here is scored, and no completeness figure is claimed. What fails is wri
 The Lean library is 34 theorems against Lean 4.14.0 with no Mathlib, no `sorry` and no custom
 axioms. The build is clean with no errors and no warnings. The axiom audit prints, for each theorem,
 either no axioms at all (12 of them), `propext` alone (6), or `propext` and `Quot.sound` (16), which
-are Lean's own kernel axioms. `PQG/TwoLayerNet.lean` carries the Rev. 2 result: naive causal isotony
+are Lean's own kernel axioms. `lean/PQG/TwoLayerNet.lean` carries the Rev. 2 result: naive causal isotony
 together with microcausality forces abelian collapse, which is why the formalisation separates the
 non-commutative region-inclusion algebra from the broadcastable classical records.
 

@@ -12,4 +12,4 @@ abstract: >-
   Observer-first derivation of quantum field theory and gravitation from finite
   disclosure, with a Lean 4 formalisation of the algebraic core and a CLASS
   computation of the resulting growth signature. Nine hypotheses are used and
-  not derived; they are stated in Section 6.
+  not derived; they are stated in Section 2.

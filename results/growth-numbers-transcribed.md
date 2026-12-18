@@ -1,6 +1,6 @@
 # The growth numbers
 
-Quoted from `../paper/physics-from-within.pdf`, Section 6.2 and the two errata. Reproduced by
+Quoted from `../paper/physics-from-within.pdf`, Section 7 and the two errata. Reproduced by
 `../tests/test_05_cosmology_khronometric_growth.py`, which integrates the growth equation directly
 with `Omega_m = 0.315`, `sigma_8(0) = 0.8111` and `mu` applied from recombination.
 
@@ -14,7 +14,7 @@ Structure growth responds to the coupling in the Poisson equation, which is the 
 
     mu = G_N / G_cosmo = 1 + (3/2) c_2 = 1.00906
 
-## Table 3. The result
+## The result
 
 `f sigma_8` at `mu = 1` and `mu = 1.00906`, with the fractional change at fixed `A_s` and at fixed
 `sigma_8(0)`. The fixed-`sigma_8` column isolates the growth history from the amplitude.

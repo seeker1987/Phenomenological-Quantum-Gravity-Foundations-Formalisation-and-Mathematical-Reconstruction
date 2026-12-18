@@ -1,6 +1,6 @@
 # Combined Verification Audit (Lean 4.14.0 + Python Physics Suite)
 
-## Part A — Lean 4.14.0 Kernel Verification (`lean4/`, Audited 10 December 2026)
+## Part A — Lean 4.14.0 Kernel Verification (`lean/`, Audited 10 December 2026)
 
 - **Toolchain:** `leanprover/lean4:v4.14.0` (zero Mathlib, clean build with `.lake` and `lake-manifest.json` removed)
 - **Core Build (`lake build`):** `✔ [9/10] Built PQG` — `0` errors, `0` warnings across 7 modules (`920` lines, `34` theorems)
@@ -10,7 +10,7 @@
   - `16/34` theorems depend only on `[propext, Quot.sound]`
   - `0` `sorryAx`, `0` custom axioms, `0` `Classical.choice`, `0` `Lean.ofReduceBool`, `0` `Lean.trustCompiler`
 - **Honest Scope Boundary:** Four definitional lemmas (`zero_time_limit`, `corollary_discharge_iff`, `observersAgree_*`, `high_constraint_undisclosed_is_relativistic`) follow directly from record fields or case splits and are not cited as physical results. The substantive proofs are `capacity_multiplicative`, `center_collapses_to_factor_iff`, the four Gaussian-integer $4\times 4$ `Krein` proofs, the three general non-commutative `ccvs_*` proofs, `sm_unique_minimum_capacity_survivor`, and arbitrary finite-list induction `eft_hedron_cauchy_schwarz_general`.
-- **New Rev. 2 Extension (`lean4/PQG/TwoLayerNet.lean`):** Formalizes Lemma 6a (`lemma6a_no_conditioning_incomparable`), the Abelian-Collapse No-Go Theorem (`naive_causal_isotony_forces_abelian_collapse`), and the Two-Layer Broadcast-Classicality Theorem (`broadcast_records_must_be_abelian`). *Note: Added after the 10 Dec 2026 local build; verified automatically on push by `.github/workflows/ci.yml` (`lake env lean PQG/TwoLayerNet.lean`).*
+- **New Rev. 2 Extension (`lean/PQG/TwoLayerNet.lean`):** Formalizes Lemma 6a (`lemma6a_no_conditioning_incomparable`), the Abelian-Collapse No-Go Theorem (`naive_causal_isotony_forces_abelian_collapse`), and the Two-Layer Broadcast-Classicality Theorem (`broadcast_records_must_be_abelian`). *Note: Added after the 10 Dec 2026 local build; verified automatically on push by `.github/workflows/ci.yml` (`lake env lean PQG/TwoLayerNet.lean`).*
 
 ---
 

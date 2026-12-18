@@ -1,13 +1,13 @@
 # The CLASS run
 
-Reconstructed from Section 6.2 of the paper, which is the only surviving record of the run in this
+Reconstructed from Section 7 of the paper, which is the only surviving record of the run in this
 repository. The raw output is missing; see `README.md`.
 
 ## Code
 
 - **CLASS v3.4.5**, built from source.
 - A patch adding an input parameter `mu_mg` to the Poisson source. The patch file is missing; its
-  intended behaviour is described in `code/README.md`.
+  intended behaviour is described below.
 - Linear theory only.
 
 ## What the patch changes
@@ -36,8 +36,8 @@ unaffected.
 
 1. **Baseline.** With `mu = 1` the unmodified run reproduces an independent integration of the growth
    equation to a few parts in 10^4, and the synchronous and Newtonian gauges agree to 0.014 per cent
-   in `sigma_8`. Table 2 of the paper, reproduced in `growth-numbers-transcribed.md`.
-2. **Modified.** With `mu = 1.00906`, the numbers of Table 3, ibid.
+   in `sigma_8`. Reproduced in `growth-numbers-transcribed.md`.
+2. **Modified.** With `mu = 1.00906`, the numbers in `growth-numbers-transcribed.md`.
 
 ## What a repeat run should check
 

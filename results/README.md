@@ -1,6 +1,6 @@
 # results/
 
-The numbers in Section 6 of the paper, and where each of them comes from.
+The numbers in Section 7 of the paper, and where each of them comes from.
 
 The growth calculation is in `../tests/test_05_cosmology_khronometric_growth.py`. It integrates
 `delta'' + (2 + d ln H / d ln a) delta' - (3/2) Omega_m(a) mu delta = 0` from recombination at

@@ -1,6 +1,6 @@
 # Lean 4 / Lake
-lean4/.lake/
-lean4/lake-manifest.json
+lean/.lake/
+lean/lake-manifest.json
 *.olean
 *.ilean
 *.trace
