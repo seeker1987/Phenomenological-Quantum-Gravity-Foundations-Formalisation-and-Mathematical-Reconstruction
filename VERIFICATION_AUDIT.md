@@ -3,7 +3,7 @@
 ## Part A — Lean 4.14.0 Kernel Verification (`lean/`, Audited 10 December 2026)
 
 - **Toolchain:** `leanprover/lean4:v4.14.0` (zero Mathlib, clean build with `.lake` and `lake-manifest.json` removed)
-- **Core Build (`lake build`):** `✔ [9/10] Built PQG` — `0` errors, `0` warnings across 7 modules (`920` lines, `34` theorems)
+- **Core Build (`lake build`):** `✔ [9/10] Built PQG` — `0` errors, `0` warnings across 7 modules (`953` lines, `34` audited theorems)
 - **Exhaustive Axiom Audit (`lake env lean PQG/AuditAll.lean`):**
   - `12/34` theorems depend on **no axioms at all** (including all three CCvS no-order-one identities, 4-anomaly cancellation, `192`/`384` capacity reconciliation, and the exact rational 4D Sen table)
   - `6/34` theorems depend only on `[propext]`
