@@ -41,8 +41,11 @@ unaffected.
 
 ## What a repeat run should check
 
-- The baseline reproduces `sigma_8(0) = 0.82301` and `f sigma_8(0.5) = 0.48089` before any
-  modification. If it does not, the discrepancy is in the setup, not in the physics.
+- The baseline reproduces `sigma_8(0) = 0.8111` at `Omega_m = 0.315` and `f sigma_8(0.5) = 0.47462`
+  before any modification. If it does not, the discrepancy is in the setup, not in the physics. An
+  earlier run reported `sigma_8(0) = 0.82301` and `f sigma_8(0.5) = 0.48089` on a superseded baseline
+  with `Omega_m = 0.31377`; those figures do not match the code and are not what a repeat run should
+  reproduce.
 - `f sigma_8` at `z = 0.5` rises by 0.40 per cent at fixed `sigma_8(0)`, not by 5.5 per cent: the
   larger figure is the fixed-`A_s` one and is dominated by the amplitude shift.
 - The sign. An earlier version of this calculation had it backwards; see the erratum.
