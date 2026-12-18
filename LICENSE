@@ -23,5 +23,5 @@ SOFTWARE.
 ---
 
 This licence covers the code: the Lean 4 files under lean/ and the Python
-scripts under code/. The paper text and figures under paper/ are the author's
+scripts under tests/. The paper text and figures under paper/ are the author's
 copyright, all rights reserved.
